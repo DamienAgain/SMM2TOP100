@@ -301,6 +301,49 @@
         }
         .level-link-btn:hover { background: var(--darker-yellow); }
         .level-link-btn.disabled { opacity: 0.5; pointer-events: none; }
+        /* Minigames */
+        .game-select { display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; margin: 1.5rem 0; }
+        .game-select-btn { flex: 1; min-width: 240px; max-width: 360px; background: var(--card-bg); border: none; border-radius: 12px; padding: 2.5rem 1.5rem; box-shadow: var(--shadow); cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 10px; transition: transform 0.2s, box-shadow 0.2s; color: var(--text-black); }
+        .game-select-btn:hover { transform: translateY(-5px); box-shadow: 0 8px 20px rgba(0,0,0,0.15); }
+        .game-select-btn i { font-size: 2.6rem; color: var(--dark-yellow); }
+        .game-select-title { font-size: 1.3rem; font-weight: 700; }
+        .game-select-desc { font-size: 0.9rem; color: var(--text-secondary); text-align: center; }
+        .game-back-btn { display: inline-flex; align-items: center; gap: 6px; margin-bottom: 1rem; color: var(--text-black); font-weight: 600; background: var(--surface-faint); padding: 8px 14px; border-radius: 20px; border: none; font-family: inherit; font-size: 1rem; cursor: pointer; transition: background 0.2s; }
+        .game-back-btn:hover { background: var(--surface-soft); }
+        .game-panel { display: none; }
+        .game-loading { text-align: center; padding: 2rem; font-size: 1.1rem; }
+        .game-loading i { margin-right: 8px; }
+        .hol-header { display: flex; justify-content: center; gap: 40px; margin-bottom: 1rem; flex-wrap: wrap; }
+        .hol-streak { text-align: center; }
+        .hol-board { display: flex; gap: 20px; justify-content: center; align-items: stretch; flex-wrap: wrap; margin: 1.5rem 0; }
+        .hol-card { flex: 1; min-width: 220px; max-width: 320px; background: var(--surface-soft); border-radius: 10px; padding: 1.2rem; text-align: center; cursor: pointer; border: 3px solid transparent; transition: border-color 0.2s, transform 0.15s, background-color 0.2s; }
+        .hol-card:hover:not(.hol-disabled) { transform: translateY(-4px); border-color: var(--dark-yellow); }
+        .hol-card.hol-disabled { cursor: default; }
+        .hol-card.hol-correct { border-color: #4caf50; background: rgba(76,175,80,0.2); }
+        .hol-card.hol-wrong { border-color: #e53935; background: rgba(229,57,53,0.2); }
+        .hol-vs { display: flex; align-items: center; justify-content: center; font-size: 1.5rem; font-weight: 700; color: var(--text-muted); padding: 0 5px; }
+        .hol-card-thumb { width: 100%; max-width: 240px; height: 135px; object-fit: cover; border-radius: 8px; margin: 0 auto 10px; display: block; background: var(--placeholder-bg); }
+        .hol-card-name { font-weight: 700; font-size: 1.1rem; margin-bottom: 4px; }
+        .hol-card-creator { color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 8px; }
+        .hol-card-rank { font-weight: 700; color: var(--darker-yellow); display: none; }
+        .hol-card.hol-revealed .hol-card-rank { display: block; }
+        .hol-feedback { text-align: center; min-height: 1.6rem; font-weight: 600; margin-top: 0.5rem; }
+        .sort-list { list-style: none; max-width: 700px; margin: 0 auto; }
+        .sort-item { display: flex; align-items: center; gap: 12px; background: var(--surface-soft); border-radius: 8px; padding: 10px 14px; margin-bottom: 10px; cursor: grab; border: 2px solid transparent; transition: border-color 0.2s, background-color 0.2s; }
+        .sort-item.dragging { opacity: 0.4; }
+        .sort-item.sort-correct { border-color: #4caf50; background: rgba(76,175,80,0.2); }
+        .sort-item.sort-incorrect { border-color: #e53935; background: rgba(229,57,53,0.2); }
+        .sort-item-handle { color: var(--text-faint); font-size: 1.1rem; }
+        .sort-item-thumb { width: 64px; height: 36px; object-fit: cover; border-radius: 4px; flex-shrink: 0; background: var(--placeholder-bg); }
+        .sort-item-info { flex: 1; min-width: 0; }
+        .sort-item-name { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+        .sort-item-creator { font-size: 0.8rem; color: var(--text-secondary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+        .sort-item-answer { font-weight: 700; font-size: 0.85rem; color: var(--text-muted); min-width: 36px; text-align: center; }
+        .sort-item-moves { display: flex; flex-direction: column; gap: 2px; }
+        .sort-item-moves button { background: var(--chip-bg); border: none; border-radius: 4px; width: 26px; height: 22px; cursor: pointer; color: var(--text-black); }
+        .sort-item-moves button:disabled { opacity: 0.3; cursor: not-allowed; }
+        .sort-actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin: 1rem 0; }
+        .sort-feedback { text-align: center; font-weight: 600; min-height: 1.6rem; margin-top: 0.5rem; }
         /* Responsive */
         @media (max-width: 900px) {
             .thumb-cell { width: 70px; }
@@ -316,6 +359,10 @@
             .social-link { min-width: 100%; }
             h2 { font-size: 1.5rem; }
             th, td { padding: 7px 8px; font-size: 0.85rem; }
+            .hol-board { flex-direction: column; align-items: stretch; }
+            .hol-card { max-width: 100%; }
+            .hol-vs { padding: 5px 0; }
+            .sort-item-creator { display: none; }
         }
         @media (max-width: 480px) {
             .pagination { flex-direction: column; align-items: center; }
@@ -349,6 +396,7 @@
         <nav><ul>
             <li><a href="#list" class="nav-link active" data-page="list"><i class="fas fa-list"></i>Top 100 List</a></li>
             <li><a href="#leaderboard" class="nav-link" data-page="leaderboard"><i class="fas fa-chart-line"></i>Leaderboard</a></li>
+            <li><a href="#games" class="nav-link" data-page="games"><i class="fas fa-gamepad"></i>Minigames</a></li>
             <li><a href="#about" class="nav-link" data-page="about"><i class="fas fa-question-circle"></i>About</a></li>
             <li><a href="#discord" class="nav-link" data-page="discord"><i class="fab fa-discord"></i>Discord</a></li>
             <li><a href="#social" class="nav-link" data-page="social"><i class="fas fa-hashtag"></i>Social Media</a></li>
@@ -432,6 +480,58 @@
                 </table>
             </div>
             <div class="pagination" id="leaderboardPagination" style="display:none;"></div>
+        </div>
+    </section>
+
+    <section id="games" class="page">
+        <h2><i class="fas fa-gamepad"></i> Minigames</h2>
+        <p class="page-hint">Try out these fun minigames!</p>
+
+        <div class="game-select" id="gameSelect">
+            <button type="button" class="game-select-btn" data-game="higherLower">
+                <i class="fas fa-arrows-alt-v"></i>
+                <span class="game-select-title">Higher or Lower</span>
+                <span class="game-select-desc">Guess which of two levels is ranked higher on the list</span>
+            </button>
+            <button type="button" class="game-select-btn" data-game="sortLevels">
+                <i class="fas fa-sort"></i>
+                <span class="game-select-title">Sort the Levels</span>
+                <span class="game-select-desc">Drag five levels into their correct rank order</span>
+            </button>
+        </div>
+
+        <div class="game-loading" id="gamesLoading" style="display:none;"><i class="fas fa-spinner"></i> Loading levels...</div>
+
+        <div id="higherLowerGame" class="game-panel" style="display:none;">
+            <button type="button" class="game-back-btn"><i class="fas fa-arrow-left"></i> Back to Minigames</button>
+            <div class="card">
+                <div class="hol-header">
+                    <div class="hol-streak">
+                        <div class="stat-tile-value" id="holStreak">0</div>
+                        <div class="stat-tile-label">Current Streak</div>
+                    </div>
+                    <div class="hol-streak">
+                        <div class="stat-tile-value" id="holBest">0</div>
+                        <div class="stat-tile-label">Best Streak</div>
+                    </div>
+                </div>
+                <p class="page-hint">Which of these two levels is ranked <strong>higher</strong> on the Top 100 list (closer to #1)? Click a level to guess.</p>
+                <div class="hol-board" id="holBoard"></div>
+                <div class="hol-feedback" id="holFeedback"></div>
+            </div>
+        </div>
+
+        <div id="sortLevelsGame" class="game-panel" style="display:none;">
+            <button type="button" class="game-back-btn"><i class="fas fa-arrow-left"></i> Back to Minigames</button>
+            <div class="card">
+                <p class="page-hint">Drag the levels (or use the arrows) into order from <strong>hardest</strong> (top) to <strong>easiest</strong> (bottom), then check your answer!</p>
+                <ul class="sort-list" id="sortList"></ul>
+                <div class="sort-actions">
+                    <button type="button" class="level-link-btn" id="sortCheckBtn"><i class="fas fa-check"></i> Check Order</button>
+                    <button type="button" class="level-link-btn" id="sortNewBtn"><i class="fas fa-redo"></i> New Levels</button>
+                </div>
+                <div class="sort-feedback" id="sortFeedback"></div>
+            </div>
         </div>
     </section>
 
@@ -603,6 +703,7 @@
         <div class="footer-links">
             <a href="#" class="nav-link" data-page="list">Top 100 List</a>
             <a href="#" class="nav-link" data-page="leaderboard">Leaderboard</a>
+            <a href="#" class="nav-link" data-page="games">Minigames</a>
             <a href="#" class="nav-link" data-page="about">About</a>
             <a href="#" class="nav-link" data-page="discord">Discord</a>
             <a href="#" class="nav-link" data-page="social">Social Media</a>
@@ -743,11 +844,27 @@
     let listCallbacks = [];
     let leaderboardLoading = false;
     let leaderboardCallbacks = [];
+
+    // ── Minigames state
+    const HOL_BEST_KEY = 'mm2top100-hol-best';
+    let holStreak = 0;
+    let holBest = (function () {
+        try { return parseInt(localStorage.getItem(HOL_BEST_KEY), 10) || 0; } catch (e) { return 0; }
+    })();
+    let holCurrentPair = null;
+    let holLocked = false;
+    let sortLevelsCurrent = [];
+    let sortChecked = false;
+
     // ── Init
     document.addEventListener('DOMContentLoaded', function () {
         initTheme();
         setupNavigation();
         setupEventListeners();
+        setupGameSelect();
+        document.getElementById('sortCheckBtn')?.addEventListener('click', checkSortOrder);
+        document.getElementById('sortNewBtn')?.addEventListener('click', newSortRound);
+        renderHolStats();
         const hash = window.location.hash.replace('#', '');
         if (hash) {
             navigateToPage(hash);
@@ -833,7 +950,8 @@
         else if (targetPage === 'leaderboard' && appData.players.length === 0) loadLeaderboardData();
         else if (targetPage === 'player' && param) showPlayerProfile(param);
         else if (targetPage === 'level' && param) showLevelProfile(param);
-        else if (targetPage !== 'player' && targetPage !== 'level') document.title = ORIGINAL_TITLE;
+        else if (targetPage === 'games') initGamesPage();
+        if (targetPage !== 'player' && targetPage !== 'level') document.title = ORIGINAL_TITLE;
         window.scrollTo({ top: 0, behavior: 'smooth' });
     }
     function setupEventListeners() {
@@ -1258,6 +1376,228 @@
         document.getElementById('levelContent').style.display = 'none';
         document.getElementById('levelError').innerHTML = '<h3><i class="fas fa-exclamation-triangle"></i> Error</h3><p>' + msg + '</p>';
         document.getElementById('levelError').style.display = 'block';
+    }
+    // ── Minigames
+    function setupGameSelect() {
+        document.querySelectorAll('.game-select-btn').forEach(function (btn) {
+            btn.addEventListener('click', function () { openGame(this.getAttribute('data-game')); });
+        });
+        document.querySelectorAll('.game-back-btn').forEach(function (btn) {
+            btn.addEventListener('click', showGameSelect);
+        });
+    }
+    function initGamesPage() {
+        showGameSelect();
+    }
+    function showGameSelect() {
+        document.getElementById('gamesLoading').style.display = 'none';
+        document.getElementById('gameSelect').style.display = 'flex';
+        document.querySelectorAll('.game-panel').forEach(p => { p.style.display = 'none'; });
+    }
+    function openGame(game) {
+        function showIt() {
+            document.getElementById('gamesLoading').style.display = 'none';
+            document.getElementById('gameSelect').style.display = 'none';
+            document.querySelectorAll('.game-panel').forEach(p => { p.style.display = 'none'; });
+            const panel = document.getElementById(game + 'Game');
+            if (panel) panel.style.display = 'block';
+            if (game === 'higherLower' && holCurrentPair === null) newHigherLowerRound();
+            if (game === 'sortLevels' && sortLevelsCurrent.length === 0) newSortRound();
+        }
+        if (appData.levels.length > 0) {
+            showIt();
+        } else {
+            document.getElementById('gameSelect').style.display = 'none';
+            document.getElementById('gamesLoading').style.display = 'block';
+            loadListData(showIt);
+        }
+    }
+    function pickRandomLevels(n, excludePlacements) {
+        const exclude = excludePlacements || [];
+        const pool = appData.levels.filter(l => !exclude.includes(l.Placement));
+        const chosen = [];
+        for (let i = 0; i < n && pool.length > 0; i++) {
+            const idx = Math.floor(Math.random() * pool.length);
+            chosen.push(pool.splice(idx, 1)[0]);
+        }
+        return chosen;
+    }
+    // Higher or Lower
+    function renderHolStats() {
+        const streakEl = document.getElementById('holStreak');
+        const bestEl = document.getElementById('holBest');
+        if (streakEl) streakEl.textContent = holStreak;
+        if (bestEl) bestEl.textContent = holBest;
+    }
+    function holCardHtml(level, side) {
+        const ytID = getYouTubeID(level.ClearVideo);
+        const thumb = ytID
+            ? '<img class="hol-card-thumb" src="' + ytThumb(ytID) + '" alt="" onerror="this.outerHTML=\'<div class=\\\'hol-card-thumb\\\' style=\\\'display:flex;align-items:center;justify-content:center;color:var(--placeholder-text);font-size:0.8rem;\\\'>No image</div>\'">'
+            : '<div class="hol-card-thumb" style="display:flex;align-items:center;justify-content:center;color:var(--placeholder-text);font-size:0.8rem;">No image</div>';
+        return '<div class="hol-card" data-side="' + side + '" data-placement="' + level.Placement + '">'
+            + thumb
+            + '<div class="hol-card-name">' + escapeHtml(level.CourseName || 'Unknown') + '</div>'
+            + '<div class="hol-card-creator">by ' + escapeHtml(level.Creator || 'Unknown') + '</div>'
+            + '<div class="hol-card-rank">#' + level.Placement + '</div>'
+            + '</div>';
+    }
+    function newHigherLowerRound() {
+        if (appData.levels.length < 2) return;
+        holLocked = false;
+        const feedback = document.getElementById('holFeedback');
+        if (feedback) feedback.innerHTML = '';
+        const pair = pickRandomLevels(2, []);
+        holCurrentPair = { a: pair[0], b: pair[1] };
+        const board = document.getElementById('holBoard');
+        board.innerHTML = holCardHtml(holCurrentPair.a, 'a') + '<div class="hol-vs">VS</div>' + holCardHtml(holCurrentPair.b, 'b');
+        board.querySelectorAll('.hol-card').forEach(function (card) {
+            card.addEventListener('click', function () { handleHolGuess(this.getAttribute('data-side')); });
+        });
+    }
+    function handleHolGuess(side) {
+        if (holLocked || !holCurrentPair) return;
+        holLocked = true;
+        const a = holCurrentPair.a, b = holCurrentPair.b;
+        const guessed = side === 'a' ? a : b;
+        const actualHigher = a.Placement < b.Placement ? a : b;
+        const correct = guessed.Placement === actualHigher.Placement;
+
+        document.querySelectorAll('#holBoard .hol-card').forEach(function (card) {
+            card.classList.add('hol-disabled', 'hol-revealed');
+            const cardLevel = card.getAttribute('data-side') === 'a' ? a : b;
+            if (cardLevel.Placement === actualHigher.Placement) card.classList.add('hol-correct');
+            if (card.getAttribute('data-side') === side && !correct) card.classList.add('hol-wrong');
+        });
+
+        const feedback = document.getElementById('holFeedback');
+        if (correct) {
+            holStreak++;
+            if (holStreak > holBest) {
+                holBest = holStreak;
+                try { localStorage.setItem(HOL_BEST_KEY, String(holBest)); } catch (e) {}
+            }
+            feedback.innerHTML = '<span style="color:#2e7d32;"><i class="fas fa-check-circle"></i> Correct! #' + actualHigher.Placement + ' is ranked higher.</span>';
+        } else {
+            holStreak = 0;
+            feedback.innerHTML = '<span style="color:#c62828;"><i class="fas fa-times-circle"></i> Not quite — #' + actualHigher.Placement + ' was ranked higher.</span>';
+        }
+        renderHolStats();
+        setTimeout(newHigherLowerRound, 1800);
+    }
+    // Sort the Levels
+    function newSortRound() {
+        if (appData.levels.length < 5) return;
+        sortChecked = false;
+        const feedback = document.getElementById('sortFeedback');
+        if (feedback) feedback.innerHTML = '';
+        const checkBtn = document.getElementById('sortCheckBtn');
+        if (checkBtn) checkBtn.disabled = false;
+        sortLevelsCurrent = pickRandomLevels(5, []);
+        for (let i = sortLevelsCurrent.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            const tmp = sortLevelsCurrent[i]; sortLevelsCurrent[i] = sortLevelsCurrent[j]; sortLevelsCurrent[j] = tmp;
+        }
+        renderSortList();
+    }
+    function renderSortList() {
+        const list = document.getElementById('sortList');
+        list.innerHTML = '';
+        sortLevelsCurrent.forEach(function (level, idx) {
+            const li = document.createElement('li');
+            li.className = 'sort-item';
+            li.draggable = true;
+            li.dataset.placement = level.Placement;
+            const ytID = getYouTubeID(level.ClearVideo);
+            const thumb = ytID
+                ? '<img class="sort-item-thumb" src="' + ytThumb(ytID) + '" alt="" onerror="this.style.visibility=\'hidden\'">'
+                : '<div class="sort-item-thumb"></div>';
+            li.innerHTML =
+                '<i class="fas fa-grip-lines sort-item-handle"></i>'
+                + thumb
+                + '<div class="sort-item-info">'
+                +   '<div class="sort-item-name">' + escapeHtml(level.CourseName || 'Unknown') + '</div>'
+                +   '<div class="sort-item-creator">by ' + escapeHtml(level.Creator || 'Unknown') + '</div>'
+                + '</div>'
+                + '<div class="sort-item-answer"></div>'
+                + '<div class="sort-item-moves">'
+                +   '<button type="button" class="sort-move-up" title="Move up" ' + (idx === 0 ? 'disabled' : '') + '><i class="fas fa-chevron-up"></i></button>'
+                +   '<button type="button" class="sort-move-down" title="Move down" ' + (idx === sortLevelsCurrent.length - 1 ? 'disabled' : '') + '><i class="fas fa-chevron-down"></i></button>'
+                + '</div>';
+            list.appendChild(li);
+        });
+        setupSortInteractions();
+    }
+    function setupSortInteractions() {
+        const list = document.getElementById('sortList');
+        let dragEl = null;
+        list.querySelectorAll('.sort-item').forEach(function (item) {
+            item.addEventListener('dragstart', function () {
+                if (sortChecked) return;
+                dragEl = item;
+                setTimeout(function () { item.classList.add('dragging'); }, 0);
+            });
+            item.addEventListener('dragend', function () {
+                item.classList.remove('dragging');
+                dragEl = null;
+                syncSortOrderFromDom();
+            });
+            item.addEventListener('dragover', function (e) {
+                e.preventDefault();
+                if (!dragEl || dragEl === item || sortChecked) return;
+                const rect = item.getBoundingClientRect();
+                const before = (e.clientY - rect.top) < rect.height / 2;
+                list.insertBefore(dragEl, before ? item : item.nextSibling);
+            });
+        });
+        list.querySelectorAll('.sort-move-up').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                if (sortChecked) return;
+                const item = btn.closest('.sort-item');
+                const prev = item.previousElementSibling;
+                if (prev) { list.insertBefore(item, prev); syncSortOrderFromDom(); renderSortList(); }
+            });
+        });
+        list.querySelectorAll('.sort-move-down').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                if (sortChecked) return;
+                const item = btn.closest('.sort-item');
+                const next = item.nextElementSibling;
+                if (next) { list.insertBefore(next, item); syncSortOrderFromDom(); renderSortList(); }
+            });
+        });
+    }
+    function syncSortOrderFromDom() {
+        const list = document.getElementById('sortList');
+        const placements = Array.from(list.querySelectorAll('.sort-item')).map(li => parseInt(li.dataset.placement, 10));
+        sortLevelsCurrent = placements.map(p => sortLevelsCurrent.find(l => l.Placement === p));
+    }
+    function checkSortOrder() {
+        if (sortChecked || sortLevelsCurrent.length === 0) return;
+        sortChecked = true;
+        const checkBtn = document.getElementById('sortCheckBtn');
+        if (checkBtn) checkBtn.disabled = true;
+
+        syncSortOrderFromDom();
+        const sortedCorrect = sortLevelsCurrent.slice().sort((a, b) => a.Placement - b.Placement);
+        let numCorrect = 0;
+        const items = document.querySelectorAll('#sortList .sort-item');
+        items.forEach(function (li, idx) {
+            const level = sortLevelsCurrent[idx];
+            const isRight = level.Placement === sortedCorrect[idx].Placement;
+            if (isRight) numCorrect++;
+            li.classList.add(isRight ? 'sort-correct' : 'sort-incorrect');
+            const answerEl = li.querySelector('.sort-item-answer');
+            if (answerEl) answerEl.textContent = '#' + level.Placement;
+            li.draggable = false;
+        });
+
+        const feedback = document.getElementById('sortFeedback');
+        if (numCorrect === sortLevelsCurrent.length) {
+            feedback.innerHTML = '<span style="color:#2e7d32;"><i class="fas fa-trophy"></i> Perfect! All ' + numCorrect + ' in the correct spot!</span>';
+        } else {
+            feedback.innerHTML = '<span style="color:#c62828;"><i class="fas fa-times-circle"></i> ' + numCorrect + ' / ' + sortLevelsCurrent.length + ' in the correct spot. Correct order: '
+                + sortedCorrect.map(l => '#' + l.Placement).join(' &rarr; ') + '</span>';
+        }
     }
     // Pagination
     function updatePagination(el, total, prop, fn) {
