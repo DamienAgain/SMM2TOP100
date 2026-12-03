@@ -121,6 +121,8 @@
         nav ul { display: flex; list-style: none; flex-wrap: wrap; gap: 5px; justify-content: center; }
         nav li { flex: 1; min-width: 120px; text-align: center; }
         nav a { display: block; color: var(--text-black); text-decoration: none; padding: 10px 15px; background-color: var(--nav-link-bg); border-radius: 5px; transition: all 0.3s ease; font-weight: 600; }
+        .nav-toggle-btn { display: none; align-items: center; gap: 8px; background-color: var(--nav-link-bg); color: var(--text-black); border: none; border-radius: 5px; padding: 10px 15px; font-weight: 600; font-size: 0.95rem; cursor: pointer; font-family: inherit; }
+        .nav-toggle-btn:hover { background-color: var(--nav-link-hover-bg); }
         nav a:hover, nav a.active { background-color: var(--nav-link-hover-bg); transform: translateY(-2px); }
         nav a i { margin-right: 8px; }
         main { padding: 2rem 0; min-height: 70vh; }
@@ -315,6 +317,9 @@
         .game-loading i { margin-right: 8px; }
         .hol-header { display: flex; justify-content: center; gap: 40px; margin-bottom: 1rem; flex-wrap: wrap; }
         .hol-streak { text-align: center; }
+        .hol-filter-row { display: flex; align-items: center; justify-content: center; gap: 10px; margin-bottom: 1rem; flex-wrap: wrap; }
+        .hol-filter-row label { font-weight: 600; }
+        .hol-filter-row select { flex: 0 0 auto; min-width: 220px; }
         .hol-board { display: flex; gap: 20px; justify-content: center; align-items: stretch; flex-wrap: wrap; margin: 1.5rem 0; }
         .hol-card { flex: 1; min-width: 220px; max-width: 320px; background: var(--surface-soft); border-radius: 10px; padding: 1.2rem; text-align: center; cursor: pointer; border: 3px solid transparent; transition: border-color 0.2s, transform 0.15s, background-color 0.2s; }
         .hol-card:hover:not(.hol-disabled) { transform: translateY(-4px); border-color: var(--dark-yellow); }
@@ -352,6 +357,9 @@
         @media (max-width: 768px) {
             .logo-area { flex-direction: column; gap: 10px; text-align: center; }
             .header-right { justify-content: center; }
+            .nav-toggle-btn { display: flex; }
+            nav#siteNav { display: none; margin-top: 10px; }
+            nav#siteNav.nav-open { display: block; }
             nav ul { flex-direction: column; }
             nav li { min-width: 100%; }
             .search-filter { flex-direction: column; }
@@ -391,9 +399,12 @@
                         <span class="theme-switch-slider"></span>
                     </span>
                 </label>
+                <button type="button" id="navToggleBtn" class="nav-toggle-btn" aria-expanded="false" aria-controls="siteNav">
+                    <i class="fas fa-bars"></i> <span>Menu</span>
+                </button>
             </div>
         </div>
-        <nav><ul>
+        <nav id="siteNav"><ul>
             <li><a href="#list" class="nav-link active" data-page="list"><i class="fas fa-list"></i>Top 100 List</a></li>
             <li><a href="#leaderboard" class="nav-link" data-page="leaderboard"><i class="fas fa-chart-line"></i>Leaderboard</a></li>
             <li><a href="#games" class="nav-link" data-page="games"><i class="fas fa-gamepad"></i>Minigames</a></li>
@@ -514,6 +525,14 @@
                         <div class="stat-tile-value" id="holBest">0</div>
                         <div class="stat-tile-label">Best Streak</div>
                     </div>
+                </div>
+                <div class="hol-filter-row">
+                    <label for="holGenreFilter">Levels:</label>
+                    <select id="holGenreFilter" class="filter-select">
+                        <option value="all">All Levels</option>
+                        <option value="kaizo">Kaizo, Precision &amp; Juggle</option>
+                        <option value="speedrun">Speedrun &amp; Precision Speedrun</option>
+                    </select>
                 </div>
                 <p class="page-hint">Which of these two levels is ranked <strong>higher</strong> on the Top 100 list (closer to #1)? Click a level to guess.</p>
                 <div class="hol-board" id="holBoard"></div>
@@ -853,6 +872,11 @@
     })();
     let holCurrentPair = null;
     let holLocked = false;
+    let holGenreFilter = 'all';
+    const HOL_GENRE_GROUPS = {
+        kaizo: ['kaizo', 'precision', 'juggle'],
+        speedrun: ['speedrun', 'precision speedrun']
+    };
     let sortLevelsCurrent = [];
     let sortChecked = false;
 
@@ -860,10 +884,18 @@
     document.addEventListener('DOMContentLoaded', function () {
         initTheme();
         setupNavigation();
+        setupMobileNav();
         setupEventListeners();
         setupGameSelect();
         document.getElementById('sortCheckBtn')?.addEventListener('click', checkSortOrder);
         document.getElementById('sortNewBtn')?.addEventListener('click', newSortRound);
+        document.getElementById('holGenreFilter')?.addEventListener('change', function () {
+            holGenreFilter = this.value;
+            holStreak = 0;
+            holCurrentPair = null;
+            renderHolStats();
+            newHigherLowerRound();
+        });
         renderHolStats();
         const hash = window.location.hash.replace('#', '');
         if (hash) {
@@ -928,6 +960,27 @@
             if (!link) return;
             e.preventDefault();
             goToPage((link.getAttribute('href') || '').replace(/^#/, ''));
+        });
+    }
+    // Mobile nav toggle — on narrow screens the full nav is collapsed by
+    // default (see the #siteNav / .nav-open rules in the mobile media
+    // query) so it doesn't eat up the whole screen; this button shows/hides
+    // it, and picking a link auto-closes it again.
+    function setupMobileNav() {
+        const btn = document.getElementById('navToggleBtn');
+        const nav = document.getElementById('siteNav');
+        if (!btn || !nav) return;
+        function setOpen(isOpen) {
+            nav.classList.toggle('nav-open', isOpen);
+            btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+            const icon = btn.querySelector('i');
+            if (icon) icon.className = isOpen ? 'fas fa-times' : 'fas fa-bars';
+        }
+        btn.addEventListener('click', function () {
+            setOpen(!nav.classList.contains('nav-open'));
+        });
+        nav.querySelectorAll('.nav-link').forEach(function (link) {
+            link.addEventListener('click', function () { setOpen(false); });
         });
     }
     function navigateToPage(pageId) {
@@ -1412,15 +1465,26 @@
             loadListData(showIt);
         }
     }
-    function pickRandomLevels(n, excludePlacements) {
+    function pickRandomLevels(n, excludePlacements, filterFn) {
         const exclude = excludePlacements || [];
-        const pool = appData.levels.filter(l => !exclude.includes(l.Placement));
+        let pool = appData.levels.filter(l => !exclude.includes(l.Placement));
+        if (filterFn) pool = pool.filter(filterFn);
         const chosen = [];
         for (let i = 0; i < n && pool.length > 0; i++) {
             const idx = Math.floor(Math.random() * pool.length);
             chosen.push(pool.splice(idx, 1)[0]);
         }
         return chosen;
+    }
+    // Returns true if a level belongs to the currently-selected Higher or
+    // Lower genre category ("all" always matches). Precision counts toward
+    // Kaizo, Precision Speedrun counts toward Speedrun, per the dropdown.
+    function levelMatchesHolFilter(level) {
+        if (holGenreFilter === 'all') return true;
+        const group = HOL_GENRE_GROUPS[holGenreFilter];
+        if (!group) return true;
+        const genre = (level.Genre || '').trim().toLowerCase();
+        return group.includes(genre);
     }
     // Higher or Lower
     function renderHolStats() {
@@ -1446,9 +1510,14 @@
         holLocked = false;
         const feedback = document.getElementById('holFeedback');
         if (feedback) feedback.innerHTML = '';
-        const pair = pickRandomLevels(2, []);
-        holCurrentPair = { a: pair[0], b: pair[1] };
         const board = document.getElementById('holBoard');
+        const pair = pickRandomLevels(2, [], levelMatchesHolFilter);
+        if (pair.length < 2) {
+            holCurrentPair = null;
+            board.innerHTML = '<p style="text-align:center;color:var(--text-muted);padding:1rem 0;">Not enough levels in this category to play — try a different filter.</p>';
+            return;
+        }
+        holCurrentPair = { a: pair[0], b: pair[1] };
         board.innerHTML = holCardHtml(holCurrentPair.a, 'a') + '<div class="hol-vs">VS</div>' + holCardHtml(holCurrentPair.b, 'b');
         board.querySelectorAll('.hol-card').forEach(function (card) {
             card.addEventListener('click', function () { handleHolGuess(this.getAttribute('data-side')); });
