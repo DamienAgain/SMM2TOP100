@@ -1515,16 +1515,9 @@
         document.getElementById('searchPlayer')?.addEventListener('input', filterLeaderboard);
         document.getElementById('filterRank')?.addEventListener('change', filterLeaderboard);
     }
-    // JSONP fetch
-    function jsonpFetch(url, cb) {
-        const name = 'cb_' + Date.now() + '_' + Math.random().toString(36).slice(2);
-        const s = document.createElement('script');
-        s.src = url + '&callback=' + name;
-        window[name] = function (data) { delete window[name]; document.head.removeChild(s); cb(null, data); };
-        s.onerror = function () { delete window[name]; cb(new Error('Network error')); };
-        document.head.appendChild(s);
-    }
-    // Load list
+    // Load list -- served as a static JSON file kept fresh by a scheduled
+    // GitHub Action (see .github/workflows/update-data.yml) instead of
+    // calling the Apps Script backend live from every visitor's browser.
     function loadListData(onDone) {
         if (onDone) listCallbacks.push(onDone);
         if (listLoading) return;
@@ -1533,24 +1526,34 @@
         document.getElementById('listError').style.display = 'none';
         document.getElementById('levelsTable').style.display = 'none';
         document.getElementById('listPagination').style.display = 'none';
-        jsonpFetch(APPS_SCRIPT_URL + '?action=getAllLevels', function (err, data) {
-            listLoading = false;
-            if (err || !data || !data.success || !data.levels) {
-                showListError('Failed to load data: ' + (data ? data.error || data.message : 'Unknown error'));
+        fetch('data/levels.json', { cache: 'no-store' })
+            .then(function (res) {
+                if (!res.ok) throw new Error('HTTP ' + res.status);
+                return res.json();
+            })
+            .then(function (data) {
+                listLoading = false;
+                if (!data || !data.success || !data.levels) {
+                    showListError('Failed to load data: ' + (data ? data.error || data.message : 'Unknown error'));
+                    listCallbacks = [];
+                    return;
+                }
+                appData.levels = data.levels;
+                appData.filteredLevels = [...data.levels];
+                updateTimestamp(data.generatedAt);
+                displayLevels();
+                document.getElementById('listLoading').style.display = 'none';
+                document.getElementById('levelsTable').style.display = 'table';
+                const cbs = listCallbacks; listCallbacks = [];
+                cbs.forEach(cb => cb());
+            })
+            .catch(function (err) {
+                listLoading = false;
+                showListError('Failed to load data: ' + err.message);
                 listCallbacks = [];
-                return;
-            }
-            appData.levels = data.levels;
-            appData.filteredLevels = [...data.levels];
-            updateTimestamp();
-            displayLevels();
-            document.getElementById('listLoading').style.display = 'none';
-            document.getElementById('levelsTable').style.display = 'table';
-            const cbs = listCallbacks; listCallbacks = [];
-            cbs.forEach(cb => cb());
-        });
+            });
     }
-    // Load leaderboard
+    // Load leaderboard -- same static-JSON approach as loadListData above.
     function loadLeaderboardData(onDone) {
         if (onDone) leaderboardCallbacks.push(onDone);
         if (leaderboardLoading) return;
@@ -1559,24 +1562,34 @@
         document.getElementById('leaderboardError').style.display = 'none';
         document.getElementById('leaderboardTable').style.display = 'none';
         document.getElementById('leaderboardPagination').style.display = 'none';
-        jsonpFetch(APPS_SCRIPT_URL + '?action=getLeaderboard', function (err, data) {
-            leaderboardLoading = false;
-            if (err || !data || !data.success || !data.players) {
-                showLeaderboardError('Failed to load leaderboard: ' + (data ? data.error || data.message : 'Unknown error'));
+        fetch('data/leaderboard.json', { cache: 'no-store' })
+            .then(function (res) {
+                if (!res.ok) throw new Error('HTTP ' + res.status);
+                return res.json();
+            })
+            .then(function (data) {
+                leaderboardLoading = false;
+                if (!data || !data.success || !data.players) {
+                    showLeaderboardError('Failed to load leaderboard: ' + (data ? data.error || data.message : 'Unknown error'));
+                    leaderboardCallbacks = [];
+                    return;
+                }
+                appData.players = data.players;
+                appData.filteredPlayers = [...data.players];
+                appData._rankMap = new Map();
+                data.players.forEach(function (p, i) { appData._rankMap.set(p.pid, i + 1); });
+                updateTimestamp(data.generatedAt);
+                displayLeaderboard();
+                document.getElementById('leaderboardLoading').style.display = 'none';
+                document.getElementById('leaderboardTable').style.display = 'table';
+                const cbs = leaderboardCallbacks; leaderboardCallbacks = [];
+                cbs.forEach(cb => cb());
+            })
+            .catch(function (err) {
+                leaderboardLoading = false;
+                showLeaderboardError('Failed to load leaderboard: ' + err.message);
                 leaderboardCallbacks = [];
-                return;
-            }
-            appData.players = data.players;
-            appData.filteredPlayers = [...data.players];
-            appData._rankMap = new Map();
-            data.players.forEach(function (p, i) { appData._rankMap.set(p.pid, i + 1); });
-            updateTimestamp();
-            displayLeaderboard();
-            document.getElementById('leaderboardLoading').style.display = 'none';
-            document.getElementById('leaderboardTable').style.display = 'table';
-            const cbs = leaderboardCallbacks; leaderboardCallbacks = [];
-            cbs.forEach(cb => cb());
-        });
+            });
     }
     // Display list
     function displayLevels() {
@@ -3089,8 +3102,9 @@
         displayLeaderboard();
     }
     // Utilities
-    function updateTimestamp() {
-        const s = new Date().toLocaleDateString('en-US', { month:'short', day:'numeric', year:'numeric', hour:'2-digit', minute:'2-digit' });
+    function updateTimestamp(generatedAt) {
+        const d = generatedAt ? new Date(generatedAt) : new Date();
+        const s = d.toLocaleDateString('en-US', { month:'short', day:'numeric', year:'numeric', hour:'2-digit', minute:'2-digit' });
         document.getElementById('lastUpdated').textContent = 'Last updated: ' + s;
         document.getElementById('footerUpdated').textContent = s;
     }
