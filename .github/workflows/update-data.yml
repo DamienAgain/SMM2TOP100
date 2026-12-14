@@ -1,10 +1,11 @@
 name: Update cached level/leaderboard data
 
-# Keeps data/levels.json and data/leaderboard.json recent by calling the existing Apps Script backend every 10 minutes and committing the result. 
+# Keeps data/levels.json and data/leaderboard.json fresh by periodically
+# calling the existing Apps Script backend and committing the result.
 
 on:
   schedule:
-    - cron: '*/10 * * * *'
+    - cron: '3,13,23,33,43,53 * * * *'
   workflow_dispatch: {}
 
 permissions:
