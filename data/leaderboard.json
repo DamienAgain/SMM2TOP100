@@ -195,9 +195,10 @@
       "name": "US BFC185 ",
       "region": "XX",
       "points": 4305.253501318721,
-      "clears": 26,
+      "clears": 27,
       "clearPlacements": [
         4,
+        5,
         8,
         9,
         10,
@@ -664,11 +665,12 @@
       "name": "FR shib。 ",
       "region": "XX",
       "points": 793.747620269268,
-      "clears": 5,
+      "clears": 6,
       "clearPlacements": [
         20,
         31,
         40,
+        56,
         58,
         74
       ],
@@ -681,11 +683,12 @@
       "name": "US Yøshı ",
       "region": "XX",
       "points": 793.259532317099,
-      "clears": 4,
+      "clears": 5,
       "clearPlacements": [
         5,
         48,
         58,
+        78,
         81
       ],
       "uploadedPlacements": [],
@@ -2615,5 +2618,5 @@
       "displayName": "SI Donkeysoup "
     }
   ],
-  "generatedAt": "2026-12-18T13:48:07.992Z"
+  "generatedAt": "2026-12-18T18:27:06.260Z"
 }

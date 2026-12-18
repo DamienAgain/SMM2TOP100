@@ -68,7 +68,7 @@
       "Creator": "Koshi",
       "Points": 500,
       "Genre": "Kaizo",
-      "Clears": 4,
+      "Clears": 5,
       "OriginalCourseID": ""
     },
     {
@@ -782,7 +782,7 @@
       "Creator": "Ark",
       "Points": 107.84399821640976,
       "Genre": "Kaizo",
-      "Clears": 2,
+      "Clears": 3,
       "OriginalCourseID": ""
     },
     {
@@ -1090,7 +1090,7 @@
       "Creator": "AndrewMM",
       "Points": 63.582950832371736,
       "Genre": "Kaizo",
-      "Clears": 9,
+      "Clears": 10,
       "OriginalCourseID": ""
     },
     {
@@ -1402,5 +1402,5 @@
       "OriginalCourseID": ""
     }
   ],
-  "generatedAt": "2026-12-18T13:48:07.992Z"
+  "generatedAt": "2026-12-18T18:27:06.260Z"
 }
