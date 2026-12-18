@@ -146,6 +146,49 @@
       "displayName": "US JCTheChamp "
     },
     {
+      "pid": "134576782921203",
+      "name": "US BFC185 ",
+      "region": "XX",
+      "points": 4805.253501318719,
+      "clears": 27,
+      "clearPlacements": [
+        4,
+        5,
+        8,
+        9,
+        10,
+        11,
+        19,
+        20,
+        31,
+        40,
+        52,
+        56,
+        57,
+        58,
+        67,
+        68,
+        70,
+        72,
+        74,
+        78,
+        80,
+        90,
+        93,
+        94,
+        95,
+        98,
+        99
+      ],
+      "uploadedPlacements": [
+        8,
+        52,
+        72
+      ],
+      "rank": "Legend",
+      "displayName": "US BFC185 "
+    },
+    {
       "pid": "127552487398193",
       "name": "US Pikа ",
       "region": "XX",
@@ -189,49 +232,6 @@
       ],
       "rank": "Legend",
       "displayName": "US Pikа "
-    },
-    {
-      "pid": "134576782921203",
-      "name": "US BFC185 ",
-      "region": "XX",
-      "points": 4305.253501318721,
-      "clears": 27,
-      "clearPlacements": [
-        4,
-        5,
-        8,
-        9,
-        10,
-        11,
-        19,
-        20,
-        31,
-        40,
-        52,
-        56,
-        57,
-        58,
-        67,
-        68,
-        70,
-        72,
-        74,
-        78,
-        80,
-        90,
-        93,
-        94,
-        95,
-        98,
-        99
-      ],
-      "uploadedPlacements": [
-        8,
-        52,
-        72
-      ],
-      "rank": "Legend",
-      "displayName": "US BFC185 "
     },
     {
       "pid": "159208566765722",
@@ -383,6 +383,38 @@
       "displayName": "JP Zoneβ_おせた (Oseta) "
     },
     {
+      "pid": "138062781667196",
+      "name": "JP m^ ",
+      "region": "XX",
+      "points": 1976.6527933398336,
+      "clears": 17,
+      "clearPlacements": [
+        28,
+        32,
+        33,
+        35,
+        36,
+        47,
+        51,
+        54,
+        55,
+        60,
+        62,
+        63,
+        66,
+        82,
+        84,
+        92,
+        100
+      ],
+      "uploadedPlacements": [
+        36,
+        47
+      ],
+      "rank": "Grandmaster",
+      "displayName": "JP m^ "
+    },
+    {
       "pid": "49844898282656",
       "name": "solea",
       "region": "JP",
@@ -412,37 +444,6 @@
       ],
       "rank": "Grandmaster",
       "displayName": "JP solea ch "
-    },
-    {
-      "pid": "138062781667196",
-      "name": "JP m^ ",
-      "region": "XX",
-      "points": 1799.5966749934557,
-      "clears": 16,
-      "clearPlacements": [
-        28,
-        32,
-        33,
-        36,
-        47,
-        51,
-        54,
-        55,
-        60,
-        62,
-        63,
-        66,
-        82,
-        84,
-        92,
-        100
-      ],
-      "uploadedPlacements": [
-        36,
-        47
-      ],
-      "rank": "Grandmaster",
-      "displayName": "JP m^ "
     },
     {
       "pid": "162671955857015",
@@ -640,6 +641,41 @@
       "displayName": "JP Zoneβ_193 "
     },
     {
+      "pid": "7609367083444",
+      "name": "FR shib。 ",
+      "region": "XX",
+      "points": 901.5916184856778,
+      "clears": 6,
+      "clearPlacements": [
+        20,
+        31,
+        40,
+        56,
+        58,
+        74
+      ],
+      "uploadedPlacements": [],
+      "rank": "Master",
+      "displayName": "FR shib。 "
+    },
+    {
+      "pid": "169903915609741",
+      "name": "US Yøshı ",
+      "region": "XX",
+      "points": 856.8424831494707,
+      "clears": 5,
+      "clearPlacements": [
+        5,
+        48,
+        58,
+        78,
+        81
+      ],
+      "uploadedPlacements": [],
+      "rank": "Master",
+      "displayName": "US Yøshı "
+    },
+    {
       "pid": "121348673829838",
       "name": "HK WaffleChop ",
       "region": "XX",
@@ -659,41 +695,6 @@
       ],
       "rank": "Master",
       "displayName": "HK WaffleChop "
-    },
-    {
-      "pid": "7609367083444",
-      "name": "FR shib。 ",
-      "region": "XX",
-      "points": 793.747620269268,
-      "clears": 6,
-      "clearPlacements": [
-        20,
-        31,
-        40,
-        56,
-        58,
-        74
-      ],
-      "uploadedPlacements": [],
-      "rank": "Master",
-      "displayName": "FR shib。 "
-    },
-    {
-      "pid": "169903915609741",
-      "name": "US Yøshı ",
-      "region": "XX",
-      "points": 793.259532317099,
-      "clears": 5,
-      "clearPlacements": [
-        5,
-        48,
-        58,
-        78,
-        81
-      ],
-      "uploadedPlacements": [],
-      "rank": "Master",
-      "displayName": "US Yøshı "
     },
     {
       "pid": "115164483746222",
@@ -1165,6 +1166,20 @@
       ],
       "rank": "Professional",
       "displayName": "US MilMario "
+    },
+    {
+      "pid": "160979244738693",
+      "name": "MX Τwinkly ",
+      "region": "XX",
+      "points": 274.25892202052677,
+      "clears": 2,
+      "clearPlacements": [
+        26,
+        83
+      ],
+      "uploadedPlacements": [],
+      "rank": "Professional",
+      "displayName": "MX Τwinkly "
     },
     {
       "pid": "167891826237765",
@@ -2214,19 +2229,6 @@
       "displayName": "DE Katz "
     },
     {
-      "pid": "160979244738693",
-      "name": "MX Τwinkly ",
-      "region": "XX",
-      "points": 56.48298222733195,
-      "clears": 1,
-      "clearPlacements": [
-        83
-      ],
-      "uploadedPlacements": [],
-      "rank": "Intermediate",
-      "displayName": "MX Τwinkly "
-    },
-    {
       "pid": "107193484975698",
       "name": "HK NoMorePlay ",
       "region": "XX",
@@ -2618,5 +2620,5 @@
       "displayName": "SI Donkeysoup "
     }
   ],
-  "generatedAt": "2026-12-18T18:27:06.260Z"
+  "generatedAt": "2026-12-18T22:17:37.429Z"
 }
