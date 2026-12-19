@@ -684,6 +684,26 @@
       "displayName": "US Yøshı "
     },
     {
+      "pid": "20488936975599",
+      "name": "はなの。",
+      "region": "JP",
+      "points": 819.3479861182727,
+      "clears": 6,
+      "clearPlacements": [
+        20,
+        31,
+        47,
+        59,
+        68,
+        97
+      ],
+      "uploadedPlacements": [
+        68
+      ],
+      "rank": "Master",
+      "displayName": "JP はなの。 (Hanano) "
+    },
+    {
       "pid": "121348673829838",
       "name": "HK WaffleChop ",
       "region": "XX",
@@ -781,25 +801,6 @@
       ],
       "rank": "Master",
       "displayName": "JP Zoneβ_そざい (Sozai) "
-    },
-    {
-      "pid": "20488936975599",
-      "name": "はなの。",
-      "region": "JP",
-      "points": 625.2298864291263,
-      "clears": 5,
-      "clearPlacements": [
-        20,
-        47,
-        59,
-        68,
-        97
-      ],
-      "uploadedPlacements": [
-        68
-      ],
-      "rank": "Master",
-      "displayName": "JP はなの。 (Hanano) "
     },
     {
       "pid": "131563792014224",
@@ -2571,5 +2572,5 @@
       "displayName": "US Cloondog "
     }
   ],
-  "generatedAt": "2026-12-19T16:04:15.292Z"
+  "generatedAt": "2026-12-19T17:21:30.382Z"
 }
