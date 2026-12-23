@@ -68,7 +68,7 @@
       "Creator": "ゆうほ",
       "Points": 575,
       "Genre": "Speedrun",
-      "Clears": 4,
+      "Clears": 3,
       "OriginalCourseID": ""
     },
     {
@@ -401,7 +401,7 @@
       "Uploader": "JP solea ch 49844898282656",
       "UploaderPID": "49844898282656",
       "UploaderRegion": "JP",
-      "Creator": "Lazuli",
+      "Creator": "Solea, Lazuli",
       "Points": 203.25609488809292,
       "Genre": "Speedrun",
       "Clears": 2,
@@ -485,7 +485,7 @@
       "Uploader": "JP solea ch 49844898282656",
       "UploaderPID": "49844898282656",
       "UploaderRegion": "JP",
-      "Creator": "Piratsu",
+      "Creator": "Solea, Piratsu",
       "Points": 177.05611834637762,
       "Genre": "Speedrun",
       "Clears": 10,
@@ -619,7 +619,7 @@
     },
     {
       "Placement": 45,
-      "CourseName": "きらきらあくむ　～Ominous Organisms～  改良版",
+      "CourseName": "きらきらあくむ　〜Ominous Organisms〜",
       "ClearVideo": "https://youtu.be/AQO5xVC7auo",
       "CourseID": "H2L-S4W-T1G",
       "Uploader": "JP りりn 115904368959401",
@@ -1402,5 +1402,5 @@
       "OriginalCourseID": ""
     }
   ],
-  "generatedAt": "2026-12-23T16:36:02.992Z"
+  "generatedAt": "2026-12-23T19:28:03.730Z"
 }

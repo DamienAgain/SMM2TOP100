@@ -494,27 +494,6 @@
       "displayName": "JP そーらー^ (Solar) "
     },
     {
-      "pid": "88684639487504",
-      "name": "テティーズ？！",
-      "region": "JP",
-      "points": 1329.5840476097756,
-      "clears": 9,
-      "clearPlacements": [
-        5,
-        35,
-        56,
-        60,
-        62,
-        64,
-        76,
-        77,
-        82
-      ],
-      "uploadedPlacements": [],
-      "rank": "Grandmaster",
-      "displayName": "JP テティーズ？！ (Tetis) "
-    },
-    {
       "pid": "107179364810522",
       "name": "チョコ。",
       "region": "JP",
@@ -723,6 +702,26 @@
       ],
       "rank": "Master",
       "displayName": "HK WaffleChop "
+    },
+    {
+      "pid": "88684639487504",
+      "name": "テティーズ？！",
+      "region": "JP",
+      "points": 754.5840476097758,
+      "clears": 8,
+      "clearPlacements": [
+        35,
+        56,
+        60,
+        62,
+        64,
+        76,
+        77,
+        82
+      ],
+      "uploadedPlacements": [],
+      "rank": "Master",
+      "displayName": "JP テティーズ？！ (Tetis) "
     },
     {
       "pid": "132759980343929",
@@ -2572,5 +2571,5 @@
       "displayName": "US Cloondog "
     }
   ],
-  "generatedAt": "2026-12-23T16:36:02.992Z"
+  "generatedAt": "2026-12-23T19:28:03.730Z"
 }
