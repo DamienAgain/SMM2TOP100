@@ -54,6 +54,12 @@
             --deleted-text: #cc0000;
             --toggle-track-off: rgba(0,0,0,0.25);
             --toggle-track-on: #4a4f5c;
+            --chart-series-1: #257de0;
+            --chart-series-2: #f47230;
+            --chart-series-3: #00b894;
+            --chart-series-4: #f2a600;
+            --chart-grid: #e7e7e7;
+            --chart-axis: #c2c2c2;
         }
         [data-theme="dark"] {
             --body-bg: #14171c;
@@ -88,6 +94,12 @@
             --toggle-track-off: rgba(255,255,255,0.25);
             --toggle-track-on: var(--darker-yellow);
             --shadow: 0 4px 16px rgba(0,0,0,0.55);
+            --chart-series-1: #338ced;
+            --chart-series-2: #e76624;
+            --chart-series-3: #00a888;
+            --chart-series-4: #d28e05;
+            --chart-grid: #303030;
+            --chart-axis: #474747;
         }
         * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
         body { background-color: var(--body-bg); color: var(--text-black); line-height: 1.6; transition: background-color 0.2s, color 0.2s; }
@@ -210,10 +222,71 @@
         .pagination button:hover:not(:disabled) { background-color: rgba(255,179,0,0.8); }
         .pagination button:disabled { opacity: 0.5; cursor: not-allowed; }
 
-        .info-section { margin-bottom: 2rem; }
+        .info-section { margin-bottom: 2rem; padding-bottom: 2rem; border-bottom: 1px solid var(--border-soft); }
+        .info-section:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: none; }
         .info-section h3 { margin-bottom: 1rem; color: var(--text-heading); font-size: 1.4rem; }
         .info-section ul, .info-section ol { margin-left: 1.5rem; margin-bottom: 1rem; }
         .info-section li { margin-bottom: 0.5rem; }
+        .info-section > p { color: var(--text-secondary); margin-bottom: 1rem; }
+        .info-section > p:last-child { margin-bottom: 0; }
+
+        /* Points section */
+        .points-intro { font-weight: 600; color: var(--text-heading) !important; }
+        .points-top10-grid {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(85px, 1fr));
+            gap: 10px; margin-bottom: 1.5rem;
+        }
+        .points-tile {
+            background: var(--surface-soft); border: 1px solid var(--border-soft);
+            border-radius: 10px; padding: 12px 6px; text-align: center;
+        }
+        .points-tile-rank { font-weight: 700; font-size: 0.85rem; color: var(--text-muted); }
+        .points-tile-value { font-size: 1.35rem; font-weight: 800; color: var(--text-heading); line-height: 1.3; }
+        .points-tile-label { font-size: 0.65rem; color: var(--text-faint); text-transform: uppercase; letter-spacing: 0.5px; }
+        .points-formula-table th, .points-formula-table td { font-size: 0.95rem; }
+        .points-formula-table td:first-child, .points-formula-table th:first-child { font-weight: 700; white-space: nowrap; }
+        .points-formula-table td:last-child { font-family: monospace; font-size: 0.88rem; }
+        .points-formula-table tr:hover { background-color: transparent; }
+
+        /* Points distribution chart */
+        .points-chart-wrap { position: relative; margin: 1.5rem 0; }
+        .points-chart-svg { width: 100%; height: auto; display: block; overflow: visible; }
+        .points-chart-svg text { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; fill: var(--text-muted); }
+        .points-chart-svg .pc-axis-label { font-size: 12px; }
+        .points-chart-svg .pc-end-label { font-size: 13px; font-weight: 700; fill: var(--text-heading); }
+        .points-chart-svg .pc-grid { stroke: var(--chart-grid); stroke-width: 1; }
+        .points-chart-svg .pc-axis { stroke: var(--chart-axis); stroke-width: 1; }
+        .points-chart-svg .pc-crosshair { stroke: var(--text-faint); stroke-width: 1; stroke-dasharray: 3 3; opacity: 0; pointer-events: none; }
+        .points-chart-svg .pc-hit-layer { fill: transparent; cursor: crosshair; }
+        .points-chart-svg .pc-hit-layer:focus { outline: none; }
+        .points-chart-svg .pc-dot { opacity: 0; pointer-events: none; }
+        .points-chart-legend { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 10px; justify-content: center; }
+        .points-chart-legend-item { display: flex; align-items: center; gap: 7px; font-size: 0.85rem; color: var(--text-secondary); }
+        .points-chart-legend-key { width: 18px; height: 0; border-top: 2.5px solid; border-radius: 2px; }
+        .points-chart-tooltip {
+            position: absolute; pointer-events: none; opacity: 0; transition: opacity 0.1s;
+            background: var(--card-bg); border: 1px solid var(--border-medium); border-radius: 6px;
+            padding: 6px 10px; font-size: 0.85rem; box-shadow: var(--shadow); white-space: nowrap; z-index: 5;
+            transform: translate(-50%, -115%);
+        }
+        .points-chart-tooltip .pc-tip-value { font-weight: 700; font-size: 0.95rem; color: var(--text-heading); }
+        .points-chart-tooltip .pc-tip-label { color: var(--text-muted); }
+        .points-chart-tooltip .pc-tip-key { display: inline-block; width: 10px; height: 2.5px; border-radius: 2px; margin-right: 5px; vertical-align: middle; }
+
+        /* Rules */
+        .rule-card {
+            display: flex; gap: 14px; align-items: flex-start;
+            background: var(--surface-soft); border-left: 4px solid var(--darker-yellow);
+            border-radius: 8px; padding: 14px 16px; margin-bottom: 12px;
+        }
+        .rule-card:last-child { margin-bottom: 0; }
+        .rule-card i { font-size: 1.2rem; color: var(--darker-yellow); margin-top: 2px; flex-shrink: 0; width: 1.2em; text-align: center; }
+        .rule-card-title { font-weight: 700; color: var(--text-heading); margin-bottom: 4px; }
+        .rule-card-body { color: var(--text-secondary); font-size: 0.95rem; }
+
+        /* Badge lists (Rank / Role systems) */
+        .badge-list { list-style: none; margin-left: 0 !important; display: flex; flex-direction: column; gap: 10px; }
+        .badge-list li { display: flex; align-items: center; gap: 10px; margin-bottom: 0 !important; color: var(--text-secondary); }
         .social-links { display: flex; flex-wrap: wrap; gap: 15px; justify-content: center; margin-top: 2rem; }
         .social-link { min-width: 300px; max-width: 300px; display: flex; align-items: center; gap: 10px; background-color: var(--card-bg); padding: 15px 25px; border-radius: 10px; text-decoration: none; color: var(--text-black); font-weight: 600; transition: all 0.3s ease; }
         .social-link:hover { transform: translateY(-5px); box-shadow: 0 8px 15px rgba(0,0,0,0.1); }
@@ -1136,33 +1209,104 @@
             </div>
             <div class="info-section">
                 <h3>How does the point system work?</h3>
-                <p>The top 10 placements have fixed point values; every level ranked below that follows a formula based on placement:</p>
-                <ul>
-                    <li><strong>#1:</strong> 1000 points</li>
-                    <li><strong>#2:</strong> 950 points</li>
-                    <li><strong>#3:</strong> 900 points</li>
-                    <li><strong>#4:</strong> 600 points</li>
-                    <li><strong>#5:</strong> 575 points</li>
-                    <li><strong>#6:</strong> 550 points</li>
-                    <li><strong>#7:</strong> 525 points</li>
-                    <li><strong>#8:</strong> 500 points</li>
-                    <li><strong>#9:</strong> 450 points</li>
-                    <li><strong>#10:</strong> 400 points</li>
-                    <li><strong>#11–20:</strong> 538 × (0.9642^(placement−1))</li>
-                    <li><strong>#21–50:</strong> 396.0208 × (e^(−0.023 × placement))</li>
-                    <li><strong>#51–100:</strong> 423.5 × (e^(−0.02493 × placement)) + 3</li>
-                </ul>
+                <p class="points-intro">The top 10 placements have fixed point values:</p>
+                <div class="points-top10-grid">
+                    <div class="points-tile">
+                        <div class="points-tile-rank">#1</div>
+                        <div class="points-tile-value">1000</div>
+                        <div class="points-tile-label">points</div>
+                    </div>
+                    <div class="points-tile">
+                        <div class="points-tile-rank">#2</div>
+                        <div class="points-tile-value">950</div>
+                        <div class="points-tile-label">points</div>
+                    </div>
+                    <div class="points-tile">
+                        <div class="points-tile-rank">#3</div>
+                        <div class="points-tile-value">900</div>
+                        <div class="points-tile-label">points</div>
+                    </div>
+                    <div class="points-tile">
+                        <div class="points-tile-rank">#4</div>
+                        <div class="points-tile-value">600</div>
+                        <div class="points-tile-label">points</div>
+                    </div>
+                    <div class="points-tile">
+                        <div class="points-tile-rank">#5</div>
+                        <div class="points-tile-value">575</div>
+                        <div class="points-tile-label">points</div>
+                    </div>
+                    <div class="points-tile">
+                        <div class="points-tile-rank">#6</div>
+                        <div class="points-tile-value">550</div>
+                        <div class="points-tile-label">points</div>
+                    </div>
+                    <div class="points-tile">
+                        <div class="points-tile-rank">#7</div>
+                        <div class="points-tile-value">525</div>
+                        <div class="points-tile-label">points</div>
+                    </div>
+                    <div class="points-tile">
+                        <div class="points-tile-rank">#8</div>
+                        <div class="points-tile-value">500</div>
+                        <div class="points-tile-label">points</div>
+                    </div>
+                    <div class="points-tile">
+                        <div class="points-tile-rank">#9</div>
+                        <div class="points-tile-value">450</div>
+                        <div class="points-tile-label">points</div>
+                    </div>
+                    <div class="points-tile">
+                        <div class="points-tile-rank">#10</div>
+                        <div class="points-tile-value">400</div>
+                        <div class="points-tile-label">points</div>
+                    </div>
+                </div>
+                <p class="points-intro">Everything below placement 10 follows a formula based on placement:</p>
+                <div class="table-container">
+                    <table class="points-formula-table">
+                        <thead>
+                            <tr><th>Placement</th><th>Formula</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>#11–20</td><td>538 × (0.9642<sup>placement−1</sup>)</td></tr>
+                            <tr><td>#21–50</td><td>396.0208 × (e<sup>−0.023 × placement</sup>)</td></tr>
+                            <tr><td>#51–100</td><td>423.5 × (e<sup>−0.02493 × placement</sup>) + 3</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="points-intro">Point value by placement:</p>
+                <div class="points-chart-wrap" id="pointsChartWrap">
+                    <svg class="points-chart-svg" id="pointsChartSvg" viewBox="0 0 900 440" role="img" aria-label="Line chart of point value by placement, from 1000 points at placement 1 down to under 40 points at placement 100."></svg>
+                    <div class="points-chart-tooltip" id="pointsChartTooltip"></div>
+                </div>
+                <div class="points-chart-legend">
+                    <div class="points-chart-legend-item"><span class="points-chart-legend-key" style="border-color: var(--chart-series-1);"></span>Top 10 (fixed)</div>
+                    <div class="points-chart-legend-item"><span class="points-chart-legend-key" style="border-color: var(--chart-series-2);"></span>#11–20</div>
+                    <div class="points-chart-legend-item"><span class="points-chart-legend-key" style="border-color: var(--chart-series-3);"></span>#21–50</div>
+                    <div class="points-chart-legend-item"><span class="points-chart-legend-key" style="border-color: var(--chart-series-4);"></span>#51–100</div>
+                </div>
             </div>
             <div class="info-section">
                 <h3>Rules</h3>
-                <ol>
-                    <li><strong>No level-breaking cheese or excessive pause buffering.</strong> The list does not accept clears on TOP100 levels that use level-breaking cheese or excessive pause buffering, and such clears will not count towards player point totals on the leaderboard. Furthermore, if you are found using these techniques or trying to pass them off as legitimate clears, you will be banned from participating in the TOP100 list & leaderboard.</li>
-                    <li><strong>Only original levels are allowed.</strong> To promote creativity and diversity, the TOP100 list does not allow levels that are modified versions of existing levels (i.e. double levels, but easy or buffed versions of levels). The list only shows original levels. This is why levels such as "Verdant Double" are not on the list.</li>
-                </ol>
+                <div class="rule-card">
+                    <i class="fas fa-ban"></i>
+                    <div>
+                        <div class="rule-card-title">No level-breaking cheese or excessive pause buffering</div>
+                        <div class="rule-card-body">The list does not accept clears on TOP100 levels that use level-breaking cheese or excessive pause buffering, and such clears will not count towards player point totals on the leaderboard. Furthermore, if you are found using these techniques or trying to pass them off as legitimate clears, you will be banned from participating in the TOP100 list & leaderboard.</div>
+                    </div>
+                </div>
+                <div class="rule-card">
+                    <i class="fas fa-copy"></i>
+                    <div>
+                        <div class="rule-card-title">Only original levels are allowed</div>
+                        <div class="rule-card-body">To promote creativity and diversity, the TOP100 list does not allow levels that are modified versions of existing levels (i.e. double levels, but easy or buffed versions of levels). The list only shows original levels. This is why levels such as "Verdant Double" are not on the list.</div>
+                    </div>
+                </div>
             </div>
             <div class="info-section">
                 <h3>Rank System</h3>
-                <ul>
+                <ul class="badge-list">
                     <li><span style="display:inline-block;padding:4px 10px;border-radius:20px;background:#00ff00;color:black;font-weight:700;font-size:0.8rem;">Novice</span> — 10+ points</li>
                     <li><span style="display:inline-block;padding:4px 10px;border-radius:20px;background:#ffff00;color:black;font-weight:700;font-size:0.8rem;">Intermediate</span> — 50+ points</li>
                     <li><span style="display:inline-block;padding:4px 10px;border-radius:20px;background:#ff9900;color:white;font-weight:700;font-size:0.8rem;">Advanced</span> — 100+ points</li>
@@ -1175,7 +1319,7 @@
             </div>
             <div class="info-section">
                 <h3>Role System (Discord)</h3>
-                <ul>
+                <ul class="badge-list">
                     <li><strong>@Diamond</strong> — At least one top 5 clear</li>
                     <li><strong>@Gold</strong> — At least one top 20 clear</li>
                     <li><strong>@Silver</strong> — At least one top 50 clear</li>
@@ -1388,10 +1532,174 @@
     let sortLevelsCurrent = [];
     let sortChecked = false;
 
+    // ── Points-by-placement chart (About page)
+    function pointValueForPlacement(placement) {
+        const TOP_10_POINTS = { 1: 1000, 2: 950, 3: 900, 4: 600, 5: 575, 6: 550, 7: 525, 8: 500, 9: 450, 10: 400 };
+        if (placement in TOP_10_POINTS) return TOP_10_POINTS[placement];
+        if (placement > 10 && placement <= 20) return 538 * (0.9642 ** (placement - 1));
+        if (placement > 20 && placement <= 50) return 396.0208 * (Math.E ** (-0.023 * placement));
+        if (placement > 50 && placement <= 100) return 423.5 * (Math.E ** (-0.02493 * placement)) + 3;
+        return 0;
+    }
+
+    function renderPointsChart() {
+        const svg = document.getElementById('pointsChartSvg');
+        const tooltip = document.getElementById('pointsChartTooltip');
+        if (!svg || !tooltip) return;
+
+        const SVG_NS = 'http://www.w3.org/2000/svg';
+        const W = 900, H = 440;
+        const margin = { top: 24, right: 20, bottom: 36, left: 56 };
+        const plotW = W - margin.left - margin.right;
+        const plotH = H - margin.top - margin.bottom;
+        const yMax = 1000;
+
+        const xScale = p => margin.left + (p - 1) / 99 * plotW;
+        const yScale = v => margin.top + (1 - v / yMax) * plotH;
+
+        const data = [];
+        for (let p = 1; p <= 100; p++) data.push({ p, v: pointValueForPlacement(p) });
+
+        const segments = [
+            { from: 1, to: 10, colorVar: '--chart-series-1' },
+            { from: 10, to: 20, colorVar: '--chart-series-2' },
+            { from: 20, to: 50, colorVar: '--chart-series-3' },
+            { from: 50, to: 100, colorVar: '--chart-series-4' }
+        ];
+
+        function el(tag, attrs) {
+            const node = document.createElementNS(SVG_NS, tag);
+            for (const k in attrs) node.setAttribute(k, attrs[k]);
+            return node;
+        }
+
+        svg.innerHTML = '';
+
+        const ySteps = [0, 200, 400, 600, 800, 1000];
+        ySteps.forEach(v => {
+            const y = yScale(v);
+            svg.appendChild(el('line', { class: 'pc-grid', x1: margin.left, x2: W - margin.right, y1: y, y2: y }));
+            const label = el('text', { class: 'pc-axis-label', x: margin.left - 8, y: y + 4, 'text-anchor': 'end' });
+            label.textContent = v;
+            svg.appendChild(label);
+        });
+
+        svg.appendChild(el('line', { class: 'pc-axis', x1: margin.left, x2: W - margin.right, y1: H - margin.bottom, y2: H - margin.bottom }));
+        [1, 10, 20, 50, 100].forEach(p => {
+            const x = xScale(p);
+            const anchor = p === 100 ? 'end' : (p === 1 ? 'start' : 'middle');
+            const tickLabel = el('text', { class: 'pc-axis-label', x: x, y: H - margin.bottom + 18, 'text-anchor': anchor });
+            tickLabel.textContent = '#' + p;
+            svg.appendChild(tickLabel);
+        });
+
+        const baselineY = yScale(0);
+        segments.forEach(seg => {
+            const segData = data.filter(d => d.p >= seg.from && d.p <= seg.to);
+            const linePts = segData.map(d => `${xScale(d.p)},${yScale(d.v)}`);
+            const areaPts = linePts.concat([
+                `${xScale(segData[segData.length - 1].p)},${baselineY}`,
+                `${xScale(segData[0].p)},${baselineY}`
+            ]).join(' ');
+            svg.appendChild(el('polygon', {
+                points: areaPts, stroke: 'none',
+                style: `fill: var(${seg.colorVar}); opacity: 0.1`
+            }));
+        });
+        segments.forEach(seg => {
+            const pts = data.filter(d => d.p >= seg.from && d.p <= seg.to)
+                .map(d => `${xScale(d.p)},${yScale(d.v)}`).join(' ');
+            svg.appendChild(el('polyline', {
+                points: pts, fill: 'none', 'stroke-width': 2,
+                'stroke-linejoin': 'round', 'stroke-linecap': 'round',
+                style: `stroke: var(${seg.colorVar})`
+            }));
+        });
+
+        const first = data[0], last = data[data.length - 1];
+        svg.appendChild(el('circle', { cx: xScale(first.p), cy: yScale(first.v), r: 4, style: `fill: var(${segments[0].colorVar})` }));
+        svg.appendChild(el('circle', { cx: xScale(last.p), cy: yScale(last.v), r: 4, style: `fill: var(${segments[segments.length - 1].colorVar})` }));
+        const startLabel = el('text', { class: 'pc-end-label', x: xScale(first.p) + 10, y: yScale(first.v) + 4, 'text-anchor': 'start' });
+        startLabel.textContent = Math.round(first.v) + ' pts';
+        svg.appendChild(startLabel);
+        const endLabel = el('text', { class: 'pc-end-label', x: xScale(last.p) - 10, y: yScale(last.v) - 10, 'text-anchor': 'end' });
+        endLabel.textContent = Math.round(last.v) + ' pts';
+        svg.appendChild(endLabel);
+
+        const crosshair = el('line', { class: 'pc-crosshair', x1: 0, x2: 0, y1: margin.top, y2: H - margin.bottom });
+        svg.appendChild(crosshair);
+        const hoverDot = el('circle', { class: 'pc-dot', r: 5 });
+        svg.appendChild(hoverDot);
+
+        const hitLayer = el('rect', { class: 'pc-hit-layer', x: margin.left, y: margin.top, width: plotW, height: plotH, tabindex: '0' });
+        svg.appendChild(hitLayer);
+
+        function segmentForPlacement(p) {
+            return segments.find(s => p >= s.from && p <= s.to) || segments[segments.length - 1];
+        }
+
+        function showForPlacement(p) {
+            p = Math.max(1, Math.min(100, Math.round(p)));
+            const d = data[p - 1];
+            const seg = segmentForPlacement(p);
+            const x = xScale(d.p), y = yScale(d.v);
+            crosshair.setAttribute('x1', x);
+            crosshair.setAttribute('x2', x);
+            crosshair.style.opacity = '1';
+            hoverDot.setAttribute('cx', x);
+            hoverDot.setAttribute('cy', y);
+            hoverDot.style.fill = `var(${seg.colorVar})`;
+            hoverDot.style.opacity = '1';
+
+            const rect = svg.getBoundingClientRect();
+            const scale = rect.width / W;
+            tooltip.style.left = (x * scale) + 'px';
+            tooltip.style.top = (y * scale) + 'px';
+            tooltip.style.opacity = '1';
+            tooltip.innerHTML = '';
+            const key = document.createElement('span');
+            key.className = 'pc-tip-key';
+            key.style.background = `var(${seg.colorVar})`;
+            const valueSpan = document.createElement('span');
+            valueSpan.className = 'pc-tip-value';
+            valueSpan.textContent = (Math.round(d.v * 10) / 10) + ' pts';
+            const labelSpan = document.createElement('span');
+            labelSpan.className = 'pc-tip-label';
+            labelSpan.textContent = ' — placement #' + d.p;
+            tooltip.appendChild(key);
+            tooltip.appendChild(valueSpan);
+            tooltip.appendChild(labelSpan);
+        }
+
+        function hideTooltip() {
+            crosshair.style.opacity = '0';
+            hoverDot.style.opacity = '0';
+            tooltip.style.opacity = '0';
+        }
+
+        hitLayer.addEventListener('pointermove', (e) => {
+            const rect = svg.getBoundingClientRect();
+            const scale = W / rect.width;
+            const localX = (e.clientX - rect.left) * scale;
+            const p = (localX - margin.left) / plotW * 99 + 1;
+            showForPlacement(p);
+        });
+        hitLayer.addEventListener('pointerleave', hideTooltip);
+
+        let focusedPlacement = 1;
+        hitLayer.addEventListener('focus', () => showForPlacement(focusedPlacement));
+        hitLayer.addEventListener('blur', hideTooltip);
+        hitLayer.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowRight') { focusedPlacement = Math.min(100, focusedPlacement + 1); showForPlacement(focusedPlacement); e.preventDefault(); }
+            else if (e.key === 'ArrowLeft') { focusedPlacement = Math.max(1, focusedPlacement - 1); showForPlacement(focusedPlacement); e.preventDefault(); }
+        });
+    }
+
     // ── Init
     document.addEventListener('DOMContentLoaded', function () {
         initTheme();
         setupNavigation();
+        renderPointsChart();
         setupMobileNav();
         setupEventListeners();
         setupGameSelect();
