@@ -5,9 +5,10 @@
       "pid": "104589450515570",
       "name": "りょうた_。",
       "region": "JP",
-      "points": 5811.427072297677,
-      "clears": 34,
+      "points": 6711.427072297678,
+      "clears": 35,
       "clearPlacements": [
+        3,
         4,
         5,
         11,
@@ -2575,5 +2576,5 @@
       "displayName": "US Cloondog "
     }
   ],
-  "generatedAt": "2026-12-25T15:00:04.731Z"
+  "generatedAt": "2026-12-25T20:27:18.549Z"
 }
