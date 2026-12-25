@@ -320,11 +320,12 @@
       "pid": "52807498325917",
       "name": "FR Bаishi ",
       "region": "XX",
-      "points": 1998.8195988722239,
-      "clears": 18,
+      "points": 2149.546068561505,
+      "clears": 19,
       "clearPlacements": [
         10,
         26,
+        42,
         43,
         44,
         46,
@@ -2574,5 +2575,5 @@
       "displayName": "US Cloondog "
     }
   ],
-  "generatedAt": "2026-12-25T00:53:17.174Z"
+  "generatedAt": "2026-12-25T07:24:46.092Z"
 }
