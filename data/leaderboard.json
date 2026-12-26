@@ -149,8 +149,8 @@
       "pid": "134576782921203",
       "name": "US BFC185 ",
       "region": "XX",
-      "points": 4859.215749831352,
-      "clears": 26,
+      "points": 4898.106640234988,
+      "clears": 27,
       "clearPlacements": [
         6,
         7,
@@ -177,6 +177,7 @@
         95,
         96,
         97,
+        99,
         100
       ],
       "uploadedPlacements": [
@@ -2576,5 +2577,5 @@
       "displayName": "US Cloondog "
     }
   ],
-  "generatedAt": "2026-12-26T00:23:49.291Z"
+  "generatedAt": "2026-12-26T06:27:16.283Z"
 }
