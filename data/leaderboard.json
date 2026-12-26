@@ -319,6 +319,39 @@
       "displayName": "JP てんのうじ　やまだ (Yamada) "
     },
     {
+      "pid": "138062781667196",
+      "name": "JP m^ ",
+      "region": "XX",
+      "points": 2459.090167514966,
+      "clears": 18,
+      "clearPlacements": [
+        15,
+        23,
+        28,
+        32,
+        33,
+        35,
+        36,
+        51,
+        53,
+        55,
+        56,
+        61,
+        63,
+        64,
+        67,
+        82,
+        85,
+        94
+      ],
+      "uploadedPlacements": [
+        36,
+        51
+      ],
+      "rank": "Grandmaster",
+      "displayName": "JP m^ "
+    },
+    {
       "pid": "52807498325917",
       "name": "FR Bаishi ",
       "region": "XX",
@@ -412,37 +445,6 @@
       "displayName": "JP solea ch "
     },
     {
-      "pid": "138062781667196",
-      "name": "JP m^ ",
-      "region": "XX",
-      "points": 1902.8169804260783,
-      "clears": 16,
-      "clearPlacements": [
-        28,
-        32,
-        33,
-        35,
-        36,
-        51,
-        53,
-        55,
-        56,
-        61,
-        63,
-        64,
-        67,
-        82,
-        85,
-        94
-      ],
-      "uploadedPlacements": [
-        36,
-        51
-      ],
-      "rank": "Grandmaster",
-      "displayName": "JP m^ "
-    },
-    {
       "pid": "162671955857015",
       "name": "よくいるぼんじん",
       "region": "JP",
@@ -466,6 +468,30 @@
       ],
       "rank": "Grandmaster",
       "displayName": "JP よくいるぼんじん (Yokuirubonjin) "
+    },
+    {
+      "pid": "88684639487504",
+      "name": "テティーズ？！",
+      "region": "JP",
+      "points": 1552.4268799186011,
+      "clears": 10,
+      "clearPlacements": [
+        5,
+        25,
+        35,
+        56,
+        60,
+        62,
+        64,
+        76,
+        77,
+        82
+      ],
+      "uploadedPlacements": [
+        5
+      ],
+      "rank": "Grandmaster",
+      "displayName": "JP テティーズ？！ (Tetis) "
     },
     {
       "pid": "163480575972805",
@@ -495,29 +521,6 @@
       ],
       "rank": "Grandmaster",
       "displayName": "JP そーらー^ (Solar) "
-    },
-    {
-      "pid": "88684639487504",
-      "name": "テティーズ？！",
-      "region": "JP",
-      "points": 1329.5840476097756,
-      "clears": 9,
-      "clearPlacements": [
-        5,
-        35,
-        56,
-        60,
-        62,
-        64,
-        76,
-        77,
-        82
-      ],
-      "uploadedPlacements": [
-        5
-      ],
-      "rank": "Grandmaster",
-      "displayName": "JP テティーズ？！ (Tetis) "
     },
     {
       "pid": "107179364810522",
@@ -2577,5 +2580,5 @@
       "displayName": "US Cloondog "
     }
   ],
-  "generatedAt": "2026-12-26T18:21:27.325Z"
+  "generatedAt": "2026-12-26T22:06:16.052Z"
 }

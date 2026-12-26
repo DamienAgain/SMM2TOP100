@@ -208,7 +208,7 @@
       "Creator": "やき",
       "Points": 322.94015971314786,
       "Genre": "Speedrun",
-      "Clears": 2,
+      "Clears": 3,
       "OriginalCourseID": ""
     },
     {
@@ -320,7 +320,7 @@
       "Creator": "rieru",
       "Points": 233.33302737573916,
       "Genre": "Speedrun",
-      "Clears": 1,
+      "Clears": 2,
       "OriginalCourseID": ""
     },
     {
@@ -348,7 +348,7 @@
       "Creator": "Soh, Surume",
       "Points": 222.84283230882565,
       "Genre": "Speedrun",
-      "Clears": 2,
+      "Clears": 3,
       "OriginalCourseID": ""
     },
     {
@@ -1402,5 +1402,5 @@
       "OriginalCourseID": ""
     }
   ],
-  "generatedAt": "2026-12-26T18:21:27.325Z"
+  "generatedAt": "2026-12-26T22:06:16.052Z"
 }
