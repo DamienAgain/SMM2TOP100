@@ -41,7 +41,7 @@
         82,
         84,
         85,
-        90,
+        91,
         94
       ],
       "uploadedPlacements": [
@@ -89,7 +89,7 @@
         69,
         71,
         92,
-        97
+        98
       ],
       "uploadedPlacements": [
         1
@@ -102,7 +102,7 @@
       "name": "US JCTheChamp ",
       "region": "XX",
       "points": 5522.653411512501,
-      "clears": 32,
+      "clears": 31,
       "clearPlacements": [
         2,
         3,
@@ -129,18 +129,17 @@
         82,
         84,
         87,
-        89,
-        91,
+        90,
         92,
-        93,
+        92,
+        94,
         95,
-        97,
-        100
+        98
       ],
       "uploadedPlacements": [
         2,
         69,
-        91
+        92
       ],
       "rank": "GOAT",
       "displayName": "US JCTheChamp "
@@ -150,7 +149,7 @@
       "name": "US BFC185 ",
       "region": "XX",
       "points": 4898.106640234988,
-      "clears": 27,
+      "clears": 26,
       "clearPlacements": [
         6,
         7,
@@ -172,12 +171,11 @@
         73,
         78,
         80,
-        91,
+        92,
         92,
         95,
         96,
-        97,
-        99,
+        98,
         100
       ],
       "uploadedPlacements": [
@@ -217,8 +215,8 @@
         84,
         92,
         95,
-        97,
-        99
+        98,
+        100
       ],
       "uploadedPlacements": [
         7,
@@ -227,7 +225,7 @@
         46,
         58,
         79,
-        99
+        100
       ],
       "rank": "Legend",
       "displayName": "US Pikа "
@@ -237,7 +235,7 @@
       "name": "CA Аrk ",
       "region": "XX",
       "points": 4102.565726501999,
-      "clears": 26,
+      "clears": 25,
       "clearPlacements": [
         6,
         9,
@@ -259,11 +257,10 @@
         81,
         84,
         92,
-        93,
+        94,
         95,
         96,
-        97,
-        99,
+        98,
         100
       ],
       "uploadedPlacements": [
@@ -307,8 +304,8 @@
         85,
         86,
         88,
-        90,
-        93,
+        91,
+        94,
         94
       ],
       "uploadedPlacements": [
@@ -375,8 +372,8 @@
         80,
         84,
         92,
-        93,
-        97
+        94,
+        98
       ],
       "uploadedPlacements": [
         10
@@ -460,7 +457,7 @@
         63,
         76,
         82,
-        90,
+        91,
         94
       ],
       "uploadedPlacements": [
@@ -607,15 +604,14 @@
       "name": "US Anthοny ",
       "region": "XX",
       "points": 1151.1404902984555,
-      "clears": 7,
+      "clears": 6,
       "clearPlacements": [
         9,
         11,
         58,
         59,
         92,
-        97,
-        100
+        98
       ],
       "uploadedPlacements": [],
       "rank": "Grandmaster",
@@ -637,7 +633,7 @@
         64,
         77,
         82,
-        93
+        94
       ],
       "uploadedPlacements": [],
       "rank": "Grandmaster",
@@ -703,7 +699,7 @@
         47,
         59,
         68,
-        97
+        98
       ],
       "uploadedPlacements": [
         68
@@ -723,7 +719,7 @@
         47,
         68,
         71,
-        97
+        98
       ],
       "uploadedPlacements": [
         20,
@@ -775,7 +771,7 @@
       "name": "US dantepower ",
       "region": "XX",
       "points": 636.5617236364968,
-      "clears": 10,
+      "clears": 9,
       "clearPlacements": [
         44,
         59,
@@ -784,8 +780,7 @@
         80,
         92,
         95,
-        97,
-        99,
+        98,
         100
       ],
       "uploadedPlacements": [],
@@ -837,7 +832,7 @@
       "clearPlacements": [
         11,
         47,
-        97
+        98
       ],
       "uploadedPlacements": [
         47
@@ -850,15 +845,14 @@
       "name": "US Darkness ",
       "region": "XX",
       "points": 524.8741654303869,
-      "clears": 7,
+      "clears": 6,
       "clearPlacements": [
         47,
         57,
         59,
         78,
         95,
-        97,
-        100
+        98
       ],
       "uploadedPlacements": [],
       "rank": "Master",
@@ -892,12 +886,12 @@
       "clearPlacements": [
         13,
         50,
-        90
+        91
       ],
       "uploadedPlacements": [
         13,
         50,
-        90
+        91
       ],
       "rank": "Master",
       "displayName": "JP Łη_ぱらそる (parasol) "
@@ -912,7 +906,7 @@
         20,
         47,
         71,
-        97
+        98
       ],
       "uploadedPlacements": [],
       "rank": "Master",
@@ -948,8 +942,8 @@
         71,
         80,
         95,
-        97,
-        99
+        98,
+        100
       ],
       "uploadedPlacements": [],
       "rank": "Professional",
@@ -1033,7 +1027,7 @@
         71,
         92,
         95,
-        97
+        98
       ],
       "uploadedPlacements": [],
       "rank": "Professional",
@@ -1307,7 +1301,7 @@
       "clearPlacements": [
         60,
         84,
-        89
+        90
       ],
       "uploadedPlacements": [],
       "rank": "Advanced",
@@ -1336,7 +1330,7 @@
       "clears": 3,
       "clearPlacements": [
         59,
-        89,
+        90,
         92
       ],
       "uploadedPlacements": [
@@ -1354,7 +1348,7 @@
       "clearPlacements": [
         63,
         79,
-        97
+        98
       ],
       "uploadedPlacements": [],
       "rank": "Advanced",
@@ -1369,7 +1363,7 @@
       "clearPlacements": [
         71,
         73,
-        97
+        98
       ],
       "uploadedPlacements": [],
       "rank": "Advanced",
@@ -1396,11 +1390,10 @@
       "name": "US гyan ",
       "region": "XX",
       "points": 179.0217302278067,
-      "clears": 3,
+      "clears": 2,
       "clearPlacements": [
         59,
-        97,
-        100
+        98
       ],
       "uploadedPlacements": [],
       "rank": "Advanced",
@@ -1456,7 +1449,7 @@
       "clears": 2,
       "clearPlacements": [
         47,
-        97
+        98
       ],
       "uploadedPlacements": [],
       "rank": "Advanced",
@@ -1470,10 +1463,10 @@
       "clears": 2,
       "clearPlacements": [
         47,
-        98
+        99
       ],
       "uploadedPlacements": [
-        98
+        99
       ],
       "rank": "Advanced",
       "displayName": "US Pete "
@@ -1486,7 +1479,7 @@
       "clears": 2,
       "clearPlacements": [
         48,
-        97
+        98
       ],
       "uploadedPlacements": [
         48
@@ -1532,7 +1525,7 @@
       "clears": 2,
       "clearPlacements": [
         76,
-        90
+        91
       ],
       "uploadedPlacements": [],
       "rank": "Advanced",
@@ -1547,7 +1540,7 @@
       "clearPlacements": [
         81,
         82,
-        93
+        94
       ],
       "uploadedPlacements": [],
       "rank": "Advanced",
@@ -1561,7 +1554,7 @@
       "clears": 2,
       "clearPlacements": [
         77,
-        90
+        91
       ],
       "uploadedPlacements": [],
       "rank": "Advanced",
@@ -1592,7 +1585,7 @@
       "clearPlacements": [
         84,
         87,
-        89
+        90
       ],
       "uploadedPlacements": [],
       "rank": "Advanced",
@@ -1648,7 +1641,7 @@
       "clears": 2,
       "clearPlacements": [
         59,
-        97
+        98
       ],
       "uploadedPlacements": [],
       "rank": "Advanced",
@@ -1705,7 +1698,7 @@
       "clears": 2,
       "clearPlacements": [
         71,
-        97
+        98
       ],
       "uploadedPlacements": [],
       "rank": "Advanced",
@@ -1839,10 +1832,10 @@
       "clears": 2,
       "clearPlacements": [
         84,
-        89
+        90
       ],
       "uploadedPlacements": [
-        89
+        90
       ],
       "rank": "Advanced",
       "displayName": "US Koopstroop "
@@ -2329,7 +2322,7 @@
       "points": 49.05256742311407,
       "clears": 1,
       "clearPlacements": [
-        89
+        90
       ],
       "uploadedPlacements": [],
       "rank": "Novice",
@@ -2342,7 +2335,7 @@
       "points": 47.9186696789456,
       "clears": 1,
       "clearPlacements": [
-        90
+        91
       ],
       "uploadedPlacements": [],
       "rank": "Novice",
@@ -2368,10 +2361,10 @@
       "points": 44.68175545881362,
       "clears": 1,
       "clearPlacements": [
-        93
+        94
       ],
       "uploadedPlacements": [
-        93
+        94
       ],
       "rank": "Novice",
       "displayName": "JP しんの (Shinno) "
@@ -2439,10 +2432,10 @@
       "points": 40.72577372649028,
       "clears": 1,
       "clearPlacements": [
-        97
+        98
       ],
       "uploadedPlacements": [
-        97
+        98
       ],
       "rank": "Novice",
       "displayName": "GB Ricо "
@@ -2454,7 +2447,7 @@
       "points": 40.72577372649028,
       "clears": 1,
       "clearPlacements": [
-        97
+        98
       ],
       "uploadedPlacements": [],
       "rank": "Novice",
@@ -2467,7 +2460,7 @@
       "points": 40.72577372649028,
       "clears": 1,
       "clearPlacements": [
-        97
+        98
       ],
       "uploadedPlacements": [],
       "rank": "Novice",
@@ -2480,7 +2473,7 @@
       "points": 40.72577372649028,
       "clears": 1,
       "clearPlacements": [
-        97
+        98
       ],
       "uploadedPlacements": [],
       "rank": "Novice",
@@ -2493,7 +2486,7 @@
       "points": 40.72577372649028,
       "clears": 1,
       "clearPlacements": [
-        97
+        98
       ],
       "uploadedPlacements": [],
       "rank": "Novice",
@@ -2506,7 +2499,7 @@
       "points": 40.72577372649028,
       "clears": 1,
       "clearPlacements": [
-        97
+        98
       ],
       "uploadedPlacements": [],
       "rank": "Novice",
@@ -2519,7 +2512,7 @@
       "points": 40.72577372649028,
       "clears": 1,
       "clearPlacements": [
-        97
+        98
       ],
       "uploadedPlacements": [],
       "rank": "Novice",
@@ -2532,7 +2525,7 @@
       "points": 40.72577372649028,
       "clears": 1,
       "clearPlacements": [
-        97
+        98
       ],
       "uploadedPlacements": [],
       "rank": "Novice",
@@ -2545,7 +2538,7 @@
       "points": 40.72577372649028,
       "clears": 1,
       "clearPlacements": [
-        97
+        98
       ],
       "uploadedPlacements": [],
       "rank": "Novice",
@@ -2558,7 +2551,7 @@
       "points": 40.72577372649028,
       "clears": 1,
       "clearPlacements": [
-        97
+        98
       ],
       "uploadedPlacements": [],
       "rank": "Novice",
@@ -2569,16 +2562,12 @@
       "name": "US Cloondog ",
       "region": "XX",
       "points": 38.007191579833446,
-      "clears": 1,
-      "clearPlacements": [
-        100
-      ],
-      "uploadedPlacements": [
-        100
-      ],
+      "clears": 0,
+      "clearPlacements": [],
+      "uploadedPlacements": [],
       "rank": "Novice",
       "displayName": "US Cloondog "
     }
   ],
-  "generatedAt": "2026-12-28T10:07:58.854Z"
+  "generatedAt": "2026-12-28T20:47:02.039Z"
 }
