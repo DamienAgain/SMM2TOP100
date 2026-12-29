@@ -5,7 +5,7 @@
       "pid": "104589450515570",
       "name": "りょうた_。",
       "region": "JP",
-      "points": 6711.427072297678,
+      "points": 6709.320081632924,
       "clears": 35,
       "clearPlacements": [
         3,
@@ -42,7 +42,7 @@
         84,
         85,
         91,
-        94
+        95
       ],
       "uploadedPlacements": [
         4,
@@ -68,7 +68,7 @@
       "pid": "123227979326354",
       "name": "FR $αηγχ ",
       "region": "XX",
-      "points": 5561.088471825541,
+      "points": 5559.107407663632,
       "clears": 19,
       "clearPlacements": [
         1,
@@ -88,7 +88,7 @@
         68,
         69,
         71,
-        92,
+        93,
         98
       ],
       "uploadedPlacements": [
@@ -101,7 +101,7 @@
       "pid": "151370553292669",
       "name": "US JCTheChamp ",
       "region": "XX",
-      "points": 5522.653411512501,
+      "points": 5478.4498648684075,
       "clears": 31,
       "clearPlacements": [
         2,
@@ -131,9 +131,9 @@
         87,
         90,
         92,
-        92,
+        93,
         94,
-        95,
+        96,
         98
       ],
       "uploadedPlacements": [
@@ -148,7 +148,7 @@
       "pid": "134576782921203",
       "name": "US BFC185 ",
       "region": "XX",
-      "points": 4898.106640234988,
+      "points": 4854.227247989609,
       "clears": 26,
       "clearPlacements": [
         6,
@@ -172,9 +172,9 @@
         78,
         80,
         92,
-        92,
-        95,
+        93,
         96,
+        97,
         98,
         100
       ],
@@ -190,7 +190,7 @@
       "pid": "127552487398193",
       "name": "US Pikа ",
       "region": "XX",
-      "points": 4432.167361905599,
+      "points": 4428.326234099911,
       "clears": 24,
       "clearPlacements": [
         6,
@@ -213,8 +213,8 @@
         79,
         80,
         84,
-        92,
-        95,
+        93,
+        96,
         98,
         100
       ],
@@ -234,7 +234,7 @@
       "pid": "159208566765722",
       "name": "CA Аrk ",
       "region": "XX",
-      "points": 4102.565726501999,
+      "points": 4058.738801743942,
       "clears": 25,
       "clearPlacements": [
         6,
@@ -256,10 +256,10 @@
         80,
         81,
         84,
-        92,
+        93,
         94,
-        95,
         96,
+        97,
         98,
         100
       ],
@@ -270,7 +270,7 @@
         41,
         42,
         71,
-        96
+        97
       ],
       "rank": "Legend",
       "displayName": "CA Аrk "
@@ -279,7 +279,7 @@
       "pid": "163961823078207",
       "name": "てんのうじ　やまだ",
       "region": "JP",
-      "points": 2789.464210936664,
+      "points": 2786.3309398464676,
       "clears": 25,
       "clearPlacements": [
         17,
@@ -306,7 +306,7 @@
         88,
         91,
         94,
-        94
+        95
       ],
       "uploadedPlacements": [
         27,
@@ -319,7 +319,7 @@
       "pid": "138062781667196",
       "name": "JP m^ ",
       "region": "XX",
-      "points": 2459.090167514966,
+      "points": 2458.089155975156,
       "clears": 18,
       "clearPlacements": [
         15,
@@ -339,7 +339,7 @@
         67,
         82,
         85,
-        94
+        95
       ],
       "uploadedPlacements": [
         36,
@@ -352,7 +352,7 @@
       "pid": "52807498325917",
       "name": "FR Bаishi ",
       "region": "XX",
-      "points": 2149.546068561505,
+      "points": 2146.5387239741535,
       "clears": 19,
       "clearPlacements": [
         10,
@@ -371,7 +371,7 @@
         79,
         80,
         84,
-        92,
+        93,
         94,
         98
       ],
@@ -385,7 +385,7 @@
       "pid": "148570532184925",
       "name": "Zoneβ_おせた",
       "region": "JP",
-      "points": 1957.5539323720998,
+      "points": 1956.5529208322894,
       "clears": 17,
       "clearPlacements": [
         25,
@@ -404,7 +404,7 @@
         77,
         82,
         88,
-        94
+        95
       ],
       "uploadedPlacements": [],
       "rank": "Grandmaster",
@@ -445,7 +445,7 @@
       "pid": "162671955857015",
       "name": "よくいるぼんじん",
       "region": "JP",
-      "points": 1569.9765761933434,
+      "points": 1567.8695855285896,
       "clears": 11,
       "clearPlacements": [
         15,
@@ -458,7 +458,7 @@
         76,
         82,
         91,
-        94
+        95
       ],
       "uploadedPlacements": [
         32
@@ -494,7 +494,7 @@
       "pid": "163480575972805",
       "name": "そーらー^",
       "region": "JP",
-      "points": 1542.00055476404,
+      "points": 1540.9995432242297,
       "clears": 14,
       "clearPlacements": [
         33,
@@ -510,7 +510,7 @@
         76,
         77,
         82,
-        94
+        95
       ],
       "uploadedPlacements": [
         37,
@@ -603,14 +603,14 @@
       "pid": "154225335044373",
       "name": "US Anthοny ",
       "region": "XX",
-      "points": 1151.1404902984555,
+      "points": 1111.1522345567134,
       "clears": 6,
       "clearPlacements": [
         9,
         11,
         58,
         59,
-        92,
+        93,
         98
       ],
       "uploadedPlacements": [],
@@ -621,7 +621,7 @@
       "pid": "56775255584693",
       "name": "JP RED。^ ",
       "region": "XX",
-      "points": 1098.430632326484,
+      "points": 1097.4043519010413,
       "clears": 10,
       "clearPlacements": [
         24,
@@ -656,7 +656,7 @@
       "pid": "7609367083444",
       "name": "FR shib。 ",
       "region": "XX",
-      "points": 894.3470100155567,
+      "points": 893.2948228331327,
       "clears": 6,
       "clearPlacements": [
         20,
@@ -664,7 +664,7 @@
         42,
         47,
         59,
-        92
+        93
       ],
       "uploadedPlacements": [],
       "rank": "Master",
@@ -691,7 +691,7 @@
       "pid": "20488936975599",
       "name": "はなの。",
       "region": "JP",
-      "points": 819.3479861182727,
+      "points": 818.4191091387885,
       "clears": 6,
       "clearPlacements": [
         20,
@@ -711,7 +711,7 @@
       "pid": "121348673829838",
       "name": "HK WaffleChop ",
       "region": "XX",
-      "points": 794.1930779161885,
+      "points": 793.2642009367042,
       "clears": 6,
       "clearPlacements": [
         20,
@@ -750,7 +750,7 @@
       "pid": "37137862360315",
       "name": "<ともき> ",
       "region": "JP",
-      "points": 653.7961076279956,
+      "points": 652.7950960881851,
       "clears": 8,
       "clearPlacements": [
         56,
@@ -760,32 +760,11 @@
         63,
         76,
         82,
-        94
+        95
       ],
       "uploadedPlacements": [],
       "rank": "Master",
       "displayName": "JP <ともき>  (Tomoki) "
-    },
-    {
-      "pid": "25464533457697",
-      "name": "US dantepower ",
-      "region": "XX",
-      "points": 636.5617236364968,
-      "clears": 9,
-      "clearPlacements": [
-        44,
-        59,
-        78,
-        79,
-        80,
-        92,
-        95,
-        98,
-        100
-      ],
-      "uploadedPlacements": [],
-      "rank": "Master",
-      "displayName": "US dantepower "
     },
     {
       "pid": "50634876572882",
@@ -804,6 +783,27 @@
       ],
       "rank": "Master",
       "displayName": "JP Zoneβ_そざい (Sozai) "
+    },
+    {
+      "pid": "25464533457697",
+      "name": "US dantepower ",
+      "region": "XX",
+      "points": 594.7134042509755,
+      "clears": 9,
+      "clearPlacements": [
+        44,
+        59,
+        78,
+        79,
+        80,
+        93,
+        96,
+        98,
+        100
+      ],
+      "uploadedPlacements": [],
+      "rank": "Master",
+      "displayName": "US dantepower "
     },
     {
       "pid": "131563792014224",
@@ -827,7 +827,7 @@
       "pid": "145703071565395",
       "name": "US BenjaRC ",
       "region": "XX",
-      "points": 548.7184038669176,
+      "points": 547.7895268874332,
       "clears": 3,
       "clearPlacements": [
         11,
@@ -839,24 +839,6 @@
       ],
       "rank": "Master",
       "displayName": "US BenjaRC "
-    },
-    {
-      "pid": "103282629681052",
-      "name": "US Darkness ",
-      "region": "XX",
-      "points": 524.8741654303869,
-      "clears": 6,
-      "clearPlacements": [
-        47,
-        57,
-        59,
-        78,
-        95,
-        98
-      ],
-      "uploadedPlacements": [],
-      "rank": "Master",
-      "displayName": "US Darkness "
     },
     {
       "pid": "115904368959401",
@@ -881,7 +863,7 @@
       "pid": "177992389235062",
       "name": "Łη_ぱらそる",
       "region": "JP",
-      "points": 520.6798113211179,
+      "points": 519.5738321961746,
       "clears": 3,
       "clearPlacements": [
         13,
@@ -900,7 +882,7 @@
       "pid": "163437347791006",
       "name": "FR Sharκy ",
       "region": "XX",
-      "points": 519.3393635202981,
+      "points": 518.4104865408137,
       "clears": 4,
       "clearPlacements": [
         20,
@@ -931,25 +913,6 @@
       "displayName": "JP げっし～^^* (Gesshi) "
     },
     {
-      "pid": "53360783900415",
-      "name": "JP My$tery ",
-      "region": "XX",
-      "points": 492.0836282410671,
-      "clears": 7,
-      "clearPlacements": [
-        48,
-        58,
-        71,
-        80,
-        95,
-        98,
-        100
-      ],
-      "uploadedPlacements": [],
-      "rank": "Professional",
-      "displayName": "JP My$tery "
-    },
-    {
       "pid": "77976079880500",
       "name": "JP Skarmοry ",
       "region": "XX",
@@ -966,10 +929,47 @@
       "displayName": "JP Skarmοry "
     },
     {
+      "pid": "53360783900415",
+      "name": "JP My$tery ",
+      "region": "XX",
+      "points": 489.29468761780333,
+      "clears": 7,
+      "clearPlacements": [
+        48,
+        58,
+        71,
+        80,
+        96,
+        98,
+        100
+      ],
+      "uploadedPlacements": [],
+      "rank": "Professional",
+      "displayName": "JP My$tery "
+    },
+    {
+      "pid": "103282629681052",
+      "name": "US Darkness ",
+      "region": "XX",
+      "points": 484.96173205109193,
+      "clears": 6,
+      "clearPlacements": [
+        47,
+        57,
+        59,
+        78,
+        96,
+        98
+      ],
+      "uploadedPlacements": [],
+      "rank": "Professional",
+      "displayName": "US Darkness "
+    },
+    {
       "pid": "165948173819625",
       "name": "JP TeЯa ",
       "region": "XX",
-      "points": 446.4521295295525,
+      "points": 445.45111798974204,
       "clears": 6,
       "clearPlacements": [
         55,
@@ -977,7 +977,7 @@
         67,
         82,
         85,
-        94
+        95
       ],
       "uploadedPlacements": [],
       "rank": "Professional",
@@ -987,7 +987,7 @@
       "pid": "52762936018368",
       "name": "Zoneβ_☆たく☆ ",
       "region": "JP",
-      "points": 437.5967365396757,
+      "points": 436.59572499986524,
       "clears": 6,
       "clearPlacements": [
         60,
@@ -995,7 +995,7 @@
         63,
         82,
         85,
-        94
+        95
       ],
       "uploadedPlacements": [],
       "rank": "Professional",
@@ -1019,14 +1019,14 @@
       "pid": "164631609521903",
       "name": "DàMéiBī",
       "region": "JP",
-      "points": 407.2814608627778,
+      "points": 404.3240318808921,
       "clears": 6,
       "clearPlacements": [
         58,
         59,
         71,
-        92,
-        95,
+        93,
+        96,
         98
       ],
       "uploadedPlacements": [],
@@ -1296,7 +1296,7 @@
       "pid": "104308879698038",
       "name": "DE FARMMEINTA ",
       "region": "XX",
-      "points": 202.11204067402298,
+      "points": 200.97814292985453,
       "clears": 3,
       "clearPlacements": [
         60,
@@ -1323,27 +1323,10 @@
       "displayName": "JP たら「「「「「「 (Tara) "
     },
     {
-      "pid": "173016065926544",
-      "name": "US FoxMаker ",
-      "region": "XX",
-      "points": 195.07527498583477,
-      "clears": 3,
-      "clearPlacements": [
-        59,
-        90,
-        92
-      ],
-      "uploadedPlacements": [
-        92
-      ],
-      "rank": "Advanced",
-      "displayName": "US FoxMаker "
-    },
-    {
       "pid": "124425175528882",
       "name": "ほ、しの",
       "region": "JP",
-      "points": 193.8722292694056,
+      "points": 192.94335228992136,
       "clears": 3,
       "clearPlacements": [
         63,
@@ -1355,19 +1338,21 @@
       "displayName": "JP ほ、しの (Hoshino) "
     },
     {
-      "pid": "24022005978102",
-      "name": "DE LeoX2 ",
+      "pid": "173016065926544",
+      "name": "US FoxMаker ",
       "region": "XX",
-      "points": 187.48508435114837,
+      "points": 192.88919005924217,
       "clears": 3,
       "clearPlacements": [
-        71,
-        73,
-        98
+        59,
+        90,
+        93
       ],
-      "uploadedPlacements": [],
+      "uploadedPlacements": [
+        93
+      ],
       "rank": "Advanced",
-      "displayName": "DE LeoX2 "
+      "displayName": "US FoxMаker "
     },
     {
       "pid": "83740109067423",
@@ -1386,18 +1371,19 @@
       "displayName": "JP π=cRT(TK) "
     },
     {
-      "pid": "172338792735008",
-      "name": "US гyan ",
+      "pid": "24022005978102",
+      "name": "DE LeoX2 ",
       "region": "XX",
-      "points": 179.0217302278067,
-      "clears": 2,
+      "points": 186.55620737166413,
+      "clears": 3,
       "clearPlacements": [
-        59,
+        71,
+        73,
         98
       ],
       "uploadedPlacements": [],
       "rank": "Advanced",
-      "displayName": "US гyan "
+      "displayName": "DE LeoX2 "
     },
     {
       "pid": "118707119409523",
@@ -1445,7 +1431,7 @@
       "pid": "177221409633661",
       "name": "US DamienSMM ",
       "region": "XX",
-      "points": 175.07824579811427,
+      "points": 174.14936881863002,
       "clears": 2,
       "clearPlacements": [
         47,
@@ -1459,7 +1445,7 @@
       "pid": "28417363917783",
       "name": "US Pete ",
       "region": "XX",
-      "points": 174.14936881863002,
+      "points": 173.2433624752597,
       "clears": 2,
       "clearPlacements": [
         47,
@@ -1475,7 +1461,7 @@
       "pid": "34648792783232",
       "name": "FR MrGamer871 ",
       "region": "XX",
-      "points": 172.02340428428536,
+      "points": 171.09452730480112,
       "clears": 2,
       "clearPlacements": [
         48,
@@ -1518,24 +1504,10 @@
       "displayName": "JP さたでーと (Saturday) "
     },
     {
-      "pid": "165209484101397",
-      "name": "JP Zoneβ_œみ ",
-      "region": "XX",
-      "points": 162.51752865053746,
-      "clears": 2,
-      "clearPlacements": [
-        76,
-        91
-      ],
-      "uploadedPlacements": [],
-      "rank": "Advanced",
-      "displayName": "JP Zoneβ_œみ "
-    },
-    {
       "pid": "161265811784068",
       "name": "DE LВH ",
       "region": "XX",
-      "points": 161.73206977655403,
+      "points": 160.70578935111115,
       "clears": 3,
       "clearPlacements": [
         81,
@@ -1545,20 +1517,6 @@
       "uploadedPlacements": [],
       "rank": "Advanced",
       "displayName": "DE LВH "
-    },
-    {
-      "pid": "139853938625894",
-      "name": "そ～！？",
-      "region": "JP",
-      "points": 160.94960688140472,
-      "clears": 2,
-      "clearPlacements": [
-        77,
-        91
-      ],
-      "uploadedPlacements": [],
-      "rank": "Advanced",
-      "displayName": "JP そ～！？ (So) "
     },
     {
       "pid": "27317261405052",
@@ -1577,19 +1535,32 @@
       "displayName": "JP Alice(#′`) "
     },
     {
-      "pid": "183917276101077",
-      "name": "US CheckPtOne ",
+      "pid": "165209484101397",
+      "name": "JP Zoneβ_œみ ",
       "region": "XX",
-      "points": 155.62565721348943,
-      "clears": 3,
+      "points": 160.30557040065096,
+      "clears": 2,
       "clearPlacements": [
-        84,
-        87,
-        90
+        76,
+        91
       ],
       "uploadedPlacements": [],
       "rank": "Advanced",
-      "displayName": "US CheckPtOne "
+      "displayName": "JP Zoneβ_œみ "
+    },
+    {
+      "pid": "139853938625894",
+      "name": "そ～！？",
+      "region": "JP",
+      "points": 158.73764863151825,
+      "clears": 2,
+      "clearPlacements": [
+        77,
+        91
+      ],
+      "uploadedPlacements": [],
+      "rank": "Advanced",
+      "displayName": "JP そ～！？ (So) "
     },
     {
       "pid": "115273440148583",
@@ -1604,6 +1575,21 @@
       "uploadedPlacements": [],
       "rank": "Advanced",
       "displayName": "JP Łη_XC "
+    },
+    {
+      "pid": "183917276101077",
+      "name": "US CheckPtOne ",
+      "region": "XX",
+      "points": 154.49175946932098,
+      "clears": 3,
+      "clearPlacements": [
+        84,
+        87,
+        90
+      ],
+      "uploadedPlacements": [],
+      "rank": "Advanced",
+      "displayName": "US CheckPtOne "
     },
     {
       "pid": "37687877009724",
@@ -1637,7 +1623,7 @@
       "pid": "161226872237090",
       "name": "US ChaseExist ",
       "region": "XX",
-      "points": 141.01453864797324,
+      "points": 140.08566166848897,
       "clears": 2,
       "clearPlacements": [
         59,
@@ -1646,6 +1632,20 @@
       "uploadedPlacements": [],
       "rank": "Advanced",
       "displayName": "US ChaseExist "
+    },
+    {
+      "pid": "172338792735008",
+      "name": "US гyan ",
+      "region": "XX",
+      "points": 140.08566166848897,
+      "clears": 2,
+      "clearPlacements": [
+        59,
+        98
+      ],
+      "uploadedPlacements": [],
+      "rank": "Advanced",
+      "displayName": "US гyan "
     },
     {
       "pid": "28608750332674",
@@ -1694,7 +1694,7 @@
       "pid": "171036866530220",
       "name": "KR kirο ",
       "region": "XX",
-      "points": 115.85963044588905,
+      "points": 114.93075346640478,
       "clears": 2,
       "clearPlacements": [
         71,
@@ -1721,11 +1721,11 @@
       "pid": "181439959457982",
       "name": "US PigPopper ",
       "region": "XX",
-      "points": 107.82523133341323,
+      "points": 106.77304415098908,
       "clears": 2,
       "clearPlacements": [
         79,
-        92
+        93
       ],
       "uploadedPlacements": [],
       "rank": "Advanced",
@@ -1828,7 +1828,7 @@
       "pid": "56519927036643",
       "name": "US Koopstroop ",
       "region": "XX",
-      "points": 104.21870161585551,
+      "points": 103.08480387168703,
       "clears": 2,
       "clearPlacements": [
         84,
@@ -2319,7 +2319,7 @@
       "pid": "65759615292117",
       "name": "JP wana57 ",
       "region": "XX",
-      "points": 49.05256742311407,
+      "points": 47.9186696789456,
       "clears": 1,
       "clearPlacements": [
         90
@@ -2332,7 +2332,7 @@
       "pid": "2839611730960",
       "name": "JP Harrrrrryy ",
       "region": "XX",
-      "points": 47.9186696789456,
+      "points": 46.81269055400236,
       "clears": 1,
       "clearPlacements": [
         91
@@ -2345,10 +2345,10 @@
       "pid": "12797933076638",
       "name": "US Crash-SMM ",
       "region": "XX",
-      "points": 45.73394264123776,
+      "points": 44.68175545881362,
       "clears": 1,
       "clearPlacements": [
-        92
+        93
       ],
       "uploadedPlacements": [],
       "rank": "Novice",
@@ -2358,7 +2358,7 @@
       "pid": "142437819433833",
       "name": "しんの",
       "region": "JP",
-      "points": 44.68175545881362,
+      "points": 43.655475033370735,
       "clears": 1,
       "clearPlacements": [
         94
@@ -2373,47 +2373,6 @@
       "pid": "1578444144932",
       "name": "もきたん",
       "region": "JP",
-      "points": 43.655475033370735,
-      "clears": 1,
-      "clearPlacements": [
-        94
-      ],
-      "uploadedPlacements": [
-        94
-      ],
-      "rank": "Novice",
-      "displayName": "JP もきたん (Mokitan) "
-    },
-    {
-      "pid": "153105315818978",
-      "name": "JP Nebo3 ",
-      "region": "XX",
-      "points": 43.655475033370735,
-      "clears": 1,
-      "clearPlacements": [
-        94
-      ],
-      "uploadedPlacements": [],
-      "rank": "Novice",
-      "displayName": "JP Nebo3 "
-    },
-    {
-      "pid": "92861581798814",
-      "name": "「 Sugar",
-      "region": "IT",
-      "points": 43.655475033370735,
-      "clears": 1,
-      "clearPlacements": [
-        94
-      ],
-      "uploadedPlacements": [],
-      "rank": "Novice",
-      "displayName": "IT 「 Sugar 」 "
-    },
-    {
-      "pid": "176077833460266",
-      "name": "CA YTBeef_21² ",
-      "region": "XX",
       "points": 42.65446349356027,
       "clears": 1,
       "clearPlacements": [
@@ -2423,13 +2382,54 @@
         95
       ],
       "rank": "Novice",
+      "displayName": "JP もきたん (Mokitan) "
+    },
+    {
+      "pid": "153105315818978",
+      "name": "JP Nebo3 ",
+      "region": "XX",
+      "points": 42.65446349356027,
+      "clears": 1,
+      "clearPlacements": [
+        95
+      ],
+      "uploadedPlacements": [],
+      "rank": "Novice",
+      "displayName": "JP Nebo3 "
+    },
+    {
+      "pid": "92861581798814",
+      "name": "「 Sugar",
+      "region": "IT",
+      "points": 42.65446349356027,
+      "clears": 1,
+      "clearPlacements": [
+        95
+      ],
+      "uploadedPlacements": [],
+      "rank": "Novice",
+      "displayName": "IT 「 Sugar 」 "
+    },
+    {
+      "pid": "176077833460266",
+      "name": "CA YTBeef_21² ",
+      "region": "XX",
+      "points": 41.67809867358302,
+      "clears": 1,
+      "clearPlacements": [
+        96
+      ],
+      "uploadedPlacements": [
+        96
+      ],
+      "rank": "Novice",
       "displayName": "CA YTBeef_21² "
     },
     {
       "pid": "51284366049964",
       "name": "GB Ricо ",
       "region": "XX",
-      "points": 40.72577372649028,
+      "points": 39.79689674700602,
       "clears": 1,
       "clearPlacements": [
         98
@@ -2444,7 +2444,7 @@
       "pid": "142650067270118",
       "name": "US Niсκ ",
       "region": "XX",
-      "points": 40.72577372649028,
+      "points": 39.79689674700602,
       "clears": 1,
       "clearPlacements": [
         98
@@ -2457,7 +2457,7 @@
       "pid": "129031019704668",
       "name": "KR Red_γøshi♪ ",
       "region": "XX",
-      "points": 40.72577372649028,
+      "points": 39.79689674700602,
       "clears": 1,
       "clearPlacements": [
         98
@@ -2470,7 +2470,7 @@
       "pid": "132534104229200",
       "name": "US Paarth_SK6 ",
       "region": "XX",
-      "points": 40.72577372649028,
+      "points": 39.79689674700602,
       "clears": 1,
       "clearPlacements": [
         98
@@ -2483,7 +2483,7 @@
       "pid": "70402602220655",
       "name": "US Pykowkyo ",
       "region": "XX",
-      "points": 40.72577372649028,
+      "points": 39.79689674700602,
       "clears": 1,
       "clearPlacements": [
         98
@@ -2496,7 +2496,7 @@
       "pid": "147888346011816",
       "name": "US ☆Τατα☆ ",
       "region": "XX",
-      "points": 40.72577372649028,
+      "points": 39.79689674700602,
       "clears": 1,
       "clearPlacements": [
         98
@@ -2509,7 +2509,7 @@
       "pid": "134297617108258",
       "name": "NO lyfi ",
       "region": "XX",
-      "points": 40.72577372649028,
+      "points": 39.79689674700602,
       "clears": 1,
       "clearPlacements": [
         98
@@ -2522,7 +2522,7 @@
       "pid": "40447351338021",
       "name": "DE Rafael_MM2 ",
       "region": "XX",
-      "points": 40.72577372649028,
+      "points": 39.79689674700602,
       "clears": 1,
       "clearPlacements": [
         98
@@ -2535,7 +2535,7 @@
       "pid": "98902732889921",
       "name": "US ΡijiηDεx ",
       "region": "XX",
-      "points": 40.72577372649028,
+      "points": 39.79689674700602,
       "clears": 1,
       "clearPlacements": [
         98
@@ -2548,7 +2548,7 @@
       "pid": "59370963707865",
       "name": "PT Flangooooo ",
       "region": "XX",
-      "points": 40.72577372649028,
+      "points": 39.79689674700602,
       "clears": 1,
       "clearPlacements": [
         98
@@ -2556,18 +2556,7 @@
       "uploadedPlacements": [],
       "rank": "Novice",
       "displayName": "PT Flangooooo "
-    },
-    {
-      "pid": "34024400834895",
-      "name": "US Cloondog ",
-      "region": "XX",
-      "points": 38.007191579833446,
-      "clears": 0,
-      "clearPlacements": [],
-      "uploadedPlacements": [],
-      "rank": "Novice",
-      "displayName": "US Cloondog "
     }
   ],
-  "generatedAt": "2026-12-29T03:16:34.713Z"
+  "generatedAt": "2026-12-29T11:17:20.686Z"
 }

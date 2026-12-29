@@ -1280,13 +1280,13 @@
       "CourseName": "JC's Dunes of a Kaizo Oasis",
       "ClearVideo": "https://youtu.be/XlMBjuc6wGI",
       "CourseID": "0SG-TGR-SFF",
-      "Uploader": "US FoxMаker 173016065926544",
-      "UploaderPID": "173016065926544",
+      "Uploader": "US JCTheChamp 151370553292669",
+      "UploaderPID": "151370553292669",
       "UploaderRegion": "US",
       "Creator": "JCTheChamp",
       "Points": 45.73394264123776,
       "Genre": "Kaizo",
-      "Clears": 13,
+      "Clears": 2,
       "OriginalCourseID": ""
     },
     {
@@ -1294,13 +1294,13 @@
       "CourseName": "Archipelagic Ashes",
       "ClearVideo": "https://www.youtube.com/watch?v=RwA0TkL6cFw",
       "CourseID": "C0M-K1G-7HF",
-      "Uploader": "XX Unknown 0",
-      "UploaderPID": "0",
-      "UploaderRegion": "XX",
+      "Uploader": "US FoxMаker 173016065926544",
+      "UploaderPID": "173016065926544",
+      "UploaderRegion": "US",
       "Creator": "RCFilter",
       "Points": 44.68175545881362,
       "Genre": "Kaizo",
-      "Clears": 0,
+      "Clears": 13,
       "OriginalCourseID": ""
     },
     {
@@ -1308,13 +1308,13 @@
       "CourseName": "Hard Mario: Deep Green",
       "ClearVideo": "https://youtu.be/T8Iknn8wXhM?si=9N75T876kmQUzXR3",
       "CourseID": "14N-L22-14G",
-      "Uploader": "JP もきたん 1578444144932",
-      "UploaderPID": "1578444144932",
+      "Uploader": "JP しんの 142437819433833",
+      "UploaderPID": "142437819433833",
       "UploaderRegion": "JP",
       "Creator": "しんの Shinno",
       "Points": 43.655475033370735,
       "Genre": "Kaizo",
-      "Clears": 12,
+      "Clears": 7,
       "OriginalCourseID": ""
     },
     {
@@ -1322,13 +1322,13 @@
       "CourseName": "The Last Memories «冥華»　～170s～",
       "ClearVideo": "https://www.youtube.com/watch?v=ygVHIF9D9HI",
       "CourseID": "588-R4C-WXF",
-      "Uploader": "CA YTBeef_21² 176077833460266",
-      "UploaderPID": "176077833460266",
-      "UploaderRegion": "CA",
+      "Uploader": "JP もきたん 1578444144932",
+      "UploaderPID": "1578444144932",
+      "UploaderRegion": "JP",
       "Creator": "Moki",
       "Points": 42.65446349356027,
       "Genre": "Speedrun",
-      "Clears": 9,
+      "Clears": 12,
       "OriginalCourseID": ""
     },
     {
@@ -1336,13 +1336,13 @@
       "CourseName": "Molten Void",
       "ClearVideo": "https://www.youtube.com/watch?v=aX7WgUIpH9Q",
       "CourseID": "YBQ-NT2-25G",
-      "Uploader": "CA Аrk 159208566765722",
-      "UploaderPID": "159208566765722",
+      "Uploader": "CA YTBeef_21² 176077833460266",
+      "UploaderPID": "176077833460266",
       "UploaderRegion": "CA",
       "Creator": "Beef21",
       "Points": 41.67809867358302,
       "Genre": "Kaizo",
-      "Clears": 2,
+      "Clears": 9,
       "OriginalCourseID": ""
     },
     {
@@ -1350,13 +1350,13 @@
       "CourseName": "Shellguruchan!!",
       "ClearVideo": "https://www.youtube.com/watch?v=6QFgdmnmNU0",
       "CourseID": "x Shellguru",
-      "Uploader": "XX Unknown 0",
-      "UploaderPID": "0",
-      "UploaderRegion": "XX",
+      "Uploader": "CA Аrk 159208566765722",
+      "UploaderPID": "159208566765722",
+      "UploaderRegion": "CA",
       "Creator": "Hukku",
       "Points": 40.72577372649028,
       "Genre": "Kaizo",
-      "Clears": 0,
+      "Clears": 2,
       "OriginalCourseID": "0MD-VPK-GJG"
     },
     {
@@ -1402,5 +1402,5 @@
       "OriginalCourseID": ""
     }
   ],
-  "generatedAt": "2026-12-29T03:16:34.713Z"
+  "generatedAt": "2026-12-29T11:17:20.686Z"
 }
