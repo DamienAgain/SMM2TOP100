@@ -1606,6 +1606,24 @@
       "displayName": "JP あわだちP (Awadachi P) "
     },
     {
+      "pid": "56519927036643",
+      "name": "US Koopstroop ",
+      "region": "XX",
+      "points": 152.1373712948011,
+      "clears": 3,
+      "clearPlacements": [
+        84,
+        89,
+        90
+      ],
+      "uploadedPlacements": [
+        89,
+        90
+      ],
+      "rank": "Advanced",
+      "displayName": "US Koopstroop "
+    },
+    {
       "pid": "37146760915221",
       "name": "れいな~~~~~~~",
       "region": "JP",
@@ -1823,22 +1841,6 @@
       "uploadedPlacements": [],
       "rank": "Advanced",
       "displayName": "US TStriker05 "
-    },
-    {
-      "pid": "56519927036643",
-      "name": "US Koopstroop ",
-      "region": "XX",
-      "points": 103.08480387168703,
-      "clears": 2,
-      "clearPlacements": [
-        84,
-        90
-      ],
-      "uploadedPlacements": [
-        90
-      ],
-      "rank": "Advanced",
-      "displayName": "US Koopstroop "
     },
     {
       "pid": "54151346907423",
@@ -2558,5 +2560,5 @@
       "displayName": "PT Flangooooo "
     }
   ],
-  "generatedAt": "2026-12-30T20:43:49.663Z"
+  "generatedAt": "2026-12-31T01:22:36.472Z"
 }

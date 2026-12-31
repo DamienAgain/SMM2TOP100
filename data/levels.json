@@ -1238,13 +1238,13 @@
       "CourseName": "Yamamura's Dojo",
       "ClearVideo": "https://www.youtube.com/watch?v=c9SqOVRVzaM",
       "CourseID": "JHN-QJR-WGF",
-      "Uploader": "XX Unknown 0",
-      "UploaderPID": "0",
-      "UploaderRegion": "XX",
+      "Uploader": "US Koopstroop 56519927036643",
+      "UploaderPID": "56519927036643",
+      "UploaderRegion": "US",
       "Creator": "Koopstrooper & Battleboomer52",
       "Points": 49.05256742311407,
       "Genre": "Precision",
-      "Clears": 0,
+      "Clears": 1,
       "OriginalCourseID": ""
     },
     {
@@ -1402,5 +1402,5 @@
       "OriginalCourseID": ""
     }
   ],
-  "generatedAt": "2026-12-30T20:43:49.663Z"
+  "generatedAt": "2026-12-31T01:22:36.472Z"
 }
